@@ -1,0 +1,603 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//darts-wk-2027//live//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Darts WK 2027 (live)
+X-WR-TIMEZONE:Europe/Amsterdam
+X-PUBLISHED-TTL:PT15M
+REFRESH-INTERVAL;VALUE=DURATION:PT15M
+BEGIN:VEVENT
+UID:darts-wk-2027-20261211-avond@wk-darts
+DTSTAMP:20261213T101603Z
+LAST-MODIFIED:20261213T101603Z
+DTSTART:20261211T190000Z
+DTEND:20261211T230000Z
+SUMMARY:🎯 Darts WK – Ronde 1 (avond) ✅
+LOCATION:Alexandra Palace\, Londen
+DESCRIPTION:✅ Joe Cullen 3–1 Tommy Morris\n✅ Max Hopp 3–2 Greg Rit
+ chie\n✅ Luke Littler 3–0 Christian Kist\n✅ Jeffrey de Graaf 3–0 Da
+ vid Fidler\n\nBron: Wikipedia · bijgewerkt 13-12 11:16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts begint
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wk-2027-20261212-middag@wk-darts
+DTSTAMP:20261213T101603Z
+LAST-MODIFIED:20261213T101603Z
+DTSTART:20261212T123000Z
+DTEND:20261212T163000Z
+SUMMARY:🎯 Darts WK – Ronde 1 (middag) ✅
+LOCATION:Alexandra Palace\, Londen
+DESCRIPTION:✅ Scott Williams 3–0 Jeffrey de Zwaan\n✅ Cameron Menzies
+  0–3 Jack Drayton\n✅ Callan Rydz 3–0 Kaya Baysal\n✅ Wessel Nijman 
+ 3–2 Jamai van den Herik\n\nBron: Wikipedia · bijgewerkt 13-12 11:16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts begint
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wk-2027-20261212-avond@wk-darts
+DTSTAMP:20261213T101603Z
+LAST-MODIFIED:20261213T101603Z
+DTSTART:20261212T190000Z
+DTEND:20261212T230000Z
+SUMMARY:🎯 Darts WK – Ronde 1 (avond) ✅
+LOCATION:Alexandra Palace\, Londen
+DESCRIPTION:✅ Maik Kuivenhoven 2–3 Adam Sevada\n✅ Niels Zonneveld 3
+ –0 Gary Mawson\n✅ James Wade 0–3 Beau Greaves\n✅ Gabriel Clemens 3
+ –2 Mal Cuming\n\nBron: Wikipedia · bijgewerkt 13-12 11:16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts begint
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wk-2027-20261213-middag@wk-darts
+DTSTAMP:20261213T101603Z
+LAST-MODIFIED:20261213T101603Z
+DTSTART:20261213T123000Z
+DTEND:20261213T163000Z
+SUMMARY:🎯 Darts WK – Ronde 1 (middag)
+LOCATION:Alexandra Palace\, Londen
+DESCRIPTION:▫️ Ian White – Kam Weng Cheng\n▫️ Connor Scutt – C
+ arl Wilson\n▫️ Andrew Gilding – Lok Yin Lee\n▫️ Chris Dobey – 
+ Cor Dekker\n\nBron: Wikipedia · bijgewerkt 13-12 11:16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts begint
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wk-2027-20261213-avond@wk-darts
+DTSTAMP:20261213T101603Z
+LAST-MODIFIED:20261213T101603Z
+DTSTART:20261213T190000Z
+DTEND:20261213T230000Z
+SUMMARY:🎯 Darts WK – Ronde 1 (avond)
+LOCATION:Alexandra Palace\, Londen
+DESCRIPTION:▫️ Madars Razma – Paolo Nebrida\n▫️ Lukas Wenig – 
+ Vicky Pruim\n▫️ Gian van Veen – Fred Krueger\n▫️ Gary Anderson 
+ – Jurjen van der Velde\n\nBron: Wikipedia · bijgewerkt 13-12 11:16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts begint
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wk-2027-20261214-avond@wk-darts
+DTSTAMP:20261213T101603Z
+LAST-MODIFIED:20261213T101603Z
+DTSTART:20261214T190000Z
+DTEND:20261214T230000Z
+SUMMARY:🎯 Darts WK – Ronde 1 (avond)
+LOCATION:Alexandra Palace\, Londen
+DESCRIPTION:▫️ Kim Huybrechts – Haruki Muramatsu\n▫️ Rob Cross 
+ – Derek Coulson\n▫️ Ross Smith – Rusty-Jake Rodriguez\n▫️ Mich
+ ael Smith – Brody Klinge\n\nBron: Wikipedia · bijgewerkt 13-12 11:16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts begint
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wk-2027-20261215-middag@wk-darts
+DTSTAMP:20261213T101603Z
+LAST-MODIFIED:20261213T101603Z
+DTSTART:20261215T123000Z
+DTEND:20261215T163000Z
+SUMMARY:🎯 Darts WK – Ronde 1 (middag)
+LOCATION:Alexandra Palace\, Londen
+DESCRIPTION:▫️ Justin Hood – Daniel Larsson\n▫️ Daryl Gurney –
+  András Borbély\n▫️ Alan Soutar – Alexander Merkx\n▫️ Ryan Sea
+ rle – Tom Sykes\n\nBron: Wikipedia · bijgewerkt 13-12 11:16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts begint
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wk-2027-20261215-avond@wk-darts
+DTSTAMP:20261213T101603Z
+LAST-MODIFIED:20261213T101603Z
+DTSTART:20261215T190000Z
+DTEND:20261215T230000Z
+SUMMARY:🎯 Darts WK – Ronde 1 (avond)
+LOCATION:Alexandra Palace\, Londen
+DESCRIPTION:▫️ Cristo Reyes – Archie Self\n▫️ James Hurrell – 
+ Charlie Manby\n▫️ Jonny Clayton – Joe Hunt\n▫️ Damon Heta – An
+ ton Ostlund\n\nBron: Wikipedia · bijgewerkt 13-12 11:16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts begint
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wk-2027-20261216-middag@wk-darts
+DTSTAMP:20261213T101603Z
+LAST-MODIFIED:20261213T101603Z
+DTSTART:20261216T123000Z
+DTEND:20261216T163000Z
+SUMMARY:🎯 Darts WK – Ronde 1 (middag)
+LOCATION:Alexandra Palace\, Londen
+DESCRIPTION:▫️ Sebastian Białecki – Christian Perez\n▫️ Rob Owe
+ n – David Cameron\n▫️ Kevin Doets – Dawid Herberg\n▫️ Josh Roc
+ k – Adam Gawlas\n\nBron: Wikipedia · bijgewerkt 13-12 11:16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts begint
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wk-2027-20261216-avond@wk-darts
+DTSTAMP:20261213T101603Z
+LAST-MODIFIED:20261213T101603Z
+DTSTART:20261216T190000Z
+DTEND:20261216T230000Z
+SUMMARY:🎯 Darts WK – Ronde 1 (avond)
+LOCATION:Alexandra Palace\, Londen
+DESCRIPTION:▫️ Karel Sedláček – David Munyua\n▫️ Raymond van B
+ arneveld – Gemma Hayter\n▫️ Luke Humphries – Owen Bates\n▫️ Ni
+ ko Springer – Tom Bissell\n\nBron: Wikipedia · bijgewerkt 13-12 11:16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts begint
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wk-2027-20261217-middag@wk-darts
+DTSTAMP:20261213T101603Z
+LAST-MODIFIED:20261213T101603Z
+DTSTART:20261217T123000Z
+DTEND:20261217T163000Z
+SUMMARY:🎯 Darts WK – Ronde 1 (middag)
+LOCATION:Alexandra Palace\, Londen
+DESCRIPTION:▫️ Mensur Suljović – Stef Kosters\n▫️ Ritchie Edhou
+ se – Darius Labanauskas\n▫️ Dirk van Duijvenbode – Rudie van Stade
+ n\n▫️ Stephen Bunting – Motomu Sakai\n\nBron: Wikipedia · bijgewerk
+ t 13-12 11:16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts begint
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wk-2027-20261217-avond@wk-darts
+DTSTAMP:20261213T101603Z
+LAST-MODIFIED:20261213T101603Z
+DTSTART:20261217T190000Z
+DTEND:20261217T230000Z
+SUMMARY:🎯 Darts WK – Ronde 1 (avond)
+LOCATION:Alexandra Palace\, Londen
+DESCRIPTION:▫️ Bradley Brooks – Paul Krohne\n▫️ Jermaine Wattime
+ na – Jesús Salate\n▫️ Gerwyn Price – Raymond Smith\n▫️ Ricky 
+ Evans – Darryl Pilgrim\n\nBron: Wikipedia · bijgewerkt 13-12 11:16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts begint
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wk-2027-20261218-middag@wk-darts
+DTSTAMP:20261213T101603Z
+LAST-MODIFIED:20261213T101603Z
+DTSTART:20261218T123000Z
+DTEND:20261218T163000Z
+SUMMARY:🎯 Darts WK – Ronde 1 (middag)
+LOCATION:Alexandra Palace\, Londen
+DESCRIPTION:▫️ Brendan Dolan – Ryuta Arihara\n▫️ Ryan Joyce – 
+ Leon Weber\n▫️ Peter Wright – Henry Coates\n▫️ Martin Schindler 
+ – Mario Vandenbogaerde\n\nBron: Wikipedia · bijgewerkt 13-12 11:16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts begint
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wk-2027-20261218-avond@wk-darts
+DTSTAMP:20261213T101603Z
+LAST-MODIFIED:20261213T101603Z
+DTSTART:20261218T190000Z
+DTEND:20261218T230000Z
+SUMMARY:🎯 Darts WK – Ronde 1 (avond)
+LOCATION:Alexandra Palace\, Londen
+DESCRIPTION:▫️ Mickey Mansell – Cam Crabtree\n▫️ Keane Barry –
+  Fallon Sherrock\n▫️ Michael van Gerwen – José Marques\n▫️ Will
+ iam O’Connor – Lihao Wen\n\nBron: Wikipedia · bijgewerkt 13-12 11:16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts begint
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wk-2027-20261219-middag@wk-darts
+DTSTAMP:20261213T101603Z
+LAST-MODIFIED:20261213T101603Z
+DTSTART:20261219T123000Z
+DTEND:20261219T163000Z
+SUMMARY:🎯 Darts WK – Ronde 1 (middag)
+LOCATION:Alexandra Palace\, Londen
+DESCRIPTION:▫️ Richard Veenstra – Man Lok Leung\n▫️ Dave Chisnal
+ l – Lisa Ashton\n▫️ Krzysztof Ratajski – Jim Long\n▫️ Danny No
+ ppert – Brayden Hall\n\nBron: Wikipedia · bijgewerkt 13-12 11:16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts begint
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wk-2027-20261219-avond@wk-darts
+DTSTAMP:20261213T101603Z
+LAST-MODIFIED:20261213T101603Z
+DTSTART:20261219T190000Z
+DTEND:20261219T230000Z
+SUMMARY:🎯 Darts WK – Ronde 1 (avond)
+LOCATION:Alexandra Palace\, Londen
+DESCRIPTION:▫️ Mike De Decker – Nitin Kumar\n▫️ Ricardo Pietrecz
+ ko – Daniel Klose\n▫️ Nathan Aspinall – Jimmy van Schie\n▫️ Lu
+ ke Woodhouse – Ben Robb\n\nBron: Wikipedia · bijgewerkt 13-12 11:16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts begint
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wk-2027-20261220-middag@wk-darts
+DTSTAMP:20261213T101603Z
+LAST-MODIFIED:20261213T101603Z
+DTSTART:20261220T123000Z
+DTEND:20261220T163000Z
+SUMMARY:🎯 Darts WK – Ronde 2 (middag)
+LOCATION:Alexandra Palace\, Londen
+DESCRIPTION:▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbekend\
+ n▫️ nog onbekend\n\nBron: Wikipedia · bijgewerkt 13-12 11:16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts begint
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wk-2027-20261220-avond@wk-darts
+DTSTAMP:20261213T101603Z
+LAST-MODIFIED:20261213T101603Z
+DTSTART:20261220T190000Z
+DTEND:20261220T230000Z
+SUMMARY:🎯 Darts WK – Ronde 2 (avond)
+LOCATION:Alexandra Palace\, Londen
+DESCRIPTION:▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbekend\
+ n▫️ nog onbekend\n\nBron: Wikipedia · bijgewerkt 13-12 11:16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts begint
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wk-2027-20261221-middag@wk-darts
+DTSTAMP:20261213T101603Z
+LAST-MODIFIED:20261213T101603Z
+DTSTART:20261221T123000Z
+DTEND:20261221T163000Z
+SUMMARY:🎯 Darts WK – Ronde 2 (middag)
+LOCATION:Alexandra Palace\, Londen
+DESCRIPTION:▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbekend\
+ n▫️ nog onbekend\n\nBron: Wikipedia · bijgewerkt 13-12 11:16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts begint
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wk-2027-20261221-avond@wk-darts
+DTSTAMP:20261213T101603Z
+LAST-MODIFIED:20261213T101603Z
+DTSTART:20261221T190000Z
+DTEND:20261221T230000Z
+SUMMARY:🎯 Darts WK – Ronde 2 (avond)
+LOCATION:Alexandra Palace\, Londen
+DESCRIPTION:▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbekend\
+ n▫️ nog onbekend\n\nBron: Wikipedia · bijgewerkt 13-12 11:16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts begint
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wk-2027-20261222-middag@wk-darts
+DTSTAMP:20261213T101603Z
+LAST-MODIFIED:20261213T101603Z
+DTSTART:20261222T123000Z
+DTEND:20261222T163000Z
+SUMMARY:🎯 Darts WK – Ronde 2 (middag)
+LOCATION:Alexandra Palace\, Londen
+DESCRIPTION:▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbekend\
+ n▫️ nog onbekend\n\nBron: Wikipedia · bijgewerkt 13-12 11:16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts begint
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wk-2027-20261222-avond@wk-darts
+DTSTAMP:20261213T101603Z
+LAST-MODIFIED:20261213T101603Z
+DTSTART:20261222T190000Z
+DTEND:20261222T230000Z
+SUMMARY:🎯 Darts WK – Ronde 2 (avond)
+LOCATION:Alexandra Palace\, Londen
+DESCRIPTION:▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbekend\
+ n▫️ nog onbekend\n\nBron: Wikipedia · bijgewerkt 13-12 11:16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts begint
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wk-2027-20261223-middag@wk-darts
+DTSTAMP:20261213T101603Z
+LAST-MODIFIED:20261213T101603Z
+DTSTART:20261223T123000Z
+DTEND:20261223T163000Z
+SUMMARY:🎯 Darts WK – Ronde 2 (middag)
+LOCATION:Alexandra Palace\, Londen
+DESCRIPTION:▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbekend\
+ n▫️ nog onbekend\n\nBron: Wikipedia · bijgewerkt 13-12 11:16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts begint
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wk-2027-20261223-avond@wk-darts
+DTSTAMP:20261213T101603Z
+LAST-MODIFIED:20261213T101603Z
+DTSTART:20261223T190000Z
+DTEND:20261223T230000Z
+SUMMARY:🎯 Darts WK – Ronde 2 (avond)
+LOCATION:Alexandra Palace\, Londen
+DESCRIPTION:▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbekend\
+ n▫️ nog onbekend\n\nBron: Wikipedia · bijgewerkt 13-12 11:16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts begint
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wk-2027-20261227-middag@wk-darts
+DTSTAMP:20261213T101603Z
+LAST-MODIFIED:20261213T101603Z
+DTSTART:20261227T123000Z
+DTEND:20261227T163000Z
+SUMMARY:🎯 Darts WK – Ronde 3 (middag)
+LOCATION:Alexandra Palace\, Londen
+DESCRIPTION:▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbekend\
+ n\nBron: Wikipedia · bijgewerkt 13-12 11:16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts begint
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wk-2027-20261227-avond@wk-darts
+DTSTAMP:20261213T101603Z
+LAST-MODIFIED:20261213T101603Z
+DTSTART:20261227T190000Z
+DTEND:20261227T230000Z
+SUMMARY:🎯 Darts WK – Ronde 3 (avond)
+LOCATION:Alexandra Palace\, Londen
+DESCRIPTION:▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbekend\
+ n\nBron: Wikipedia · bijgewerkt 13-12 11:16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts begint
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wk-2027-20261228-middag@wk-darts
+DTSTAMP:20261213T101603Z
+LAST-MODIFIED:20261213T101603Z
+DTSTART:20261228T123000Z
+DTEND:20261228T163000Z
+SUMMARY:🎯 Darts WK – Ronde 3 (middag)
+LOCATION:Alexandra Palace\, Londen
+DESCRIPTION:▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbekend\
+ n\nBron: Wikipedia · bijgewerkt 13-12 11:16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts begint
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wk-2027-20261228-avond@wk-darts
+DTSTAMP:20261213T101603Z
+LAST-MODIFIED:20261213T101603Z
+DTSTART:20261228T190000Z
+DTEND:20261228T230000Z
+SUMMARY:🎯 Darts WK – Ronde 3 (avond)
+LOCATION:Alexandra Palace\, Londen
+DESCRIPTION:▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbekend\
+ n\nBron: Wikipedia · bijgewerkt 13-12 11:16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts begint
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wk-2027-20261229-middag@wk-darts
+DTSTAMP:20261213T101603Z
+LAST-MODIFIED:20261213T101603Z
+DTSTART:20261229T123000Z
+DTEND:20261229T163000Z
+SUMMARY:🎯 Darts WK – Ronde 3 (middag)
+LOCATION:Alexandra Palace\, Londen
+DESCRIPTION:▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbekend\
+ n\nBron: Wikipedia · bijgewerkt 13-12 11:16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts begint
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wk-2027-20261229-avond@wk-darts
+DTSTAMP:20261213T101603Z
+LAST-MODIFIED:20261213T101603Z
+DTSTART:20261229T190000Z
+DTEND:20261229T230000Z
+SUMMARY:🎯 Darts WK – Ronde 3 + Ronde 4 (avond)
+LOCATION:Alexandra Palace\, Londen
+DESCRIPTION:▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbekend\
+ n\nBron: Wikipedia · bijgewerkt 13-12 11:16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts begint
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wk-2027-20261230-middag@wk-darts
+DTSTAMP:20261213T101603Z
+LAST-MODIFIED:20261213T101603Z
+DTSTART:20261230T123000Z
+DTEND:20261230T163000Z
+SUMMARY:🎯 Darts WK – Ronde 4 (middag)
+LOCATION:Alexandra Palace\, Londen
+DESCRIPTION:▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbekend\
+ n\nBron: Wikipedia · bijgewerkt 13-12 11:16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts begint
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wk-2027-20261230-avond@wk-darts
+DTSTAMP:20261213T101603Z
+LAST-MODIFIED:20261213T101603Z
+DTSTART:20261230T190000Z
+DTEND:20261230T230000Z
+SUMMARY:🎯 Darts WK – Ronde 4 (avond)
+LOCATION:Alexandra Palace\, Londen
+DESCRIPTION:▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbekend\
+ n\nBron: Wikipedia · bijgewerkt 13-12 11:16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts begint
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wk-2027-20270101-middag@wk-darts
+DTSTAMP:20261213T101603Z
+LAST-MODIFIED:20261213T101603Z
+DTSTART:20270101T123000Z
+DTEND:20270101T163000Z
+SUMMARY:🎯 Darts WK – Kwartfinale (middag)
+LOCATION:Alexandra Palace\, Londen
+DESCRIPTION:▫️ nog onbekend\n▫️ nog onbekend\n\nBron: Wikipedia ·
+  bijgewerkt 13-12 11:16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts begint
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wk-2027-20270101-avond@wk-darts
+DTSTAMP:20261213T101603Z
+LAST-MODIFIED:20261213T101603Z
+DTSTART:20270101T190000Z
+DTEND:20270101T230000Z
+SUMMARY:🎯 Darts WK – Kwartfinale (avond)
+LOCATION:Alexandra Palace\, Londen
+DESCRIPTION:▫️ nog onbekend\n▫️ nog onbekend\n\nBron: Wikipedia ·
+  bijgewerkt 13-12 11:16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts begint
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wk-2027-20270102-avond@wk-darts
+DTSTAMP:20261213T101603Z
+LAST-MODIFIED:20261213T101603Z
+DTSTART:20270102T193000Z
+DTEND:20270102T233000Z
+SUMMARY:🎯 Darts WK – Halve finale (avond)
+LOCATION:Alexandra Palace\, Londen
+DESCRIPTION:▫️ nog onbekend\n▫️ nog onbekend\n\nBron: Wikipedia ·
+  bijgewerkt 13-12 11:16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts begint
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wk-2027-20270103-avond@wk-darts
+DTSTAMP:20261213T101603Z
+LAST-MODIFIED:20261213T101603Z
+DTSTART:20270103T200000Z
+DTEND:20270103T233000Z
+SUMMARY:🎯 Darts WK – FINALE (avond)
+LOCATION:Alexandra Palace\, Londen
+DESCRIPTION:▫️ nog onbekend\n\nBron: Wikipedia · bijgewerkt 13-12 11:
+ 16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts begint
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
