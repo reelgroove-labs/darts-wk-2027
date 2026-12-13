@@ -7,3 +7,8 @@ Subscribe: `webcal://reelgroove-labs.github.io/darts-wk-2027/darts-wk-2027.ics`
 
 Dutch matches only (separate calendar, give it its own colour):
 `webcal://reelgroove-labs.github.io/darts-wk-2027/darts-wk-2027-nl.ics`
+
+## Cloudflare Worker (preferred)
+`worker/` builds the same two feeds on every request straight from Wikipedia (cached 60 s),
+falling back to the GitHub Pages copy if Wikipedia fails or the page layout changes.
+Deploy with `cd worker && npx wrangler deploy`.
