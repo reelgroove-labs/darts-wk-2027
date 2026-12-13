@@ -7,6 +7,7 @@ PAGE = "2027_PDC_World_Darts_Championship"
 API = "https://en.wikipedia.org/w/api.php"
 UA = "darts-wk-ics/1.0 (github actions)"
 OUT = "docs/darts-wk-2027.ics"
+OUT_NL = "docs/darts-wk-2027-nl.ics"
 
 # Wikipedia captions say 19:00 for SF/F; Alexandra Palace lists later start times.
 TIME_OVERRIDE = {("2027-01-02", "19:00"): "19:30", ("2027-01-03", "19:00"): "20:00"}
@@ -23,10 +24,25 @@ def api(**params):
         return json.load(r)
 
 
-def fetch_schedule():
+def fetch_section(name):
     secs = api(action="parse", page=PAGE, prop="sections")["parse"]["sections"]
-    idx = next(s["index"] for s in secs if s["line"].strip() == "Schedule")
+    idx = next(s["index"] for s in secs if s["line"].strip() == name)
     return api(action="parse", page=PAGE, prop="wikitext", section=idx)["parse"]["wikitext"]
+
+
+def norm(name):
+    return re.sub(r"[^a-z]", "", name.lower())
+
+
+def dutch_players(text):
+    """Names (normalised) of players listed with NED in the qualifiers list."""
+    out = set()
+    for m in re.finditer(r"\{\{flagathlete\|\[\[(?:[^|\]]*\|)?([^\]]*)\]\]\|NED\}\}", text):
+        out.add(norm(m.group(1)))
+    for m in re.finditer(r"\{\{flagathlete\|([^\[|{}]+)\|NED\}\}", text):
+        out.add(norm(m.group(1)))
+    assert len(out) >= 10, f"only {len(out)} Dutch players found"
+    return out
 
 
 def clean_player(cell):
@@ -108,12 +124,10 @@ def match_line(mt):
     return f"▫️ {a} – {b}"
 
 
-def build(sessions, now):
+def build(sessions, now, dutch):
     stamp = now.strftime("%Y%m%dT%H%M%SZ")
     local = now.astimezone(timezone(timedelta(hours=1))).strftime("%d-%m %H:%M")
-    L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//darts-wk-2027//live//NL", "CALSCALE:GREGORIAN",
-         "METHOD:PUBLISH", "X-WR-CALNAME:Darts WK 2027 (live)", "X-WR-TIMEZONE:Europe/Amsterdam",
-         "X-PUBLISHED-TTL:PT15M", "REFRESH-INTERVAL;VALUE=DURATION:PT15M"]
+    main_ev, nl_ev = [], []
     for s in sessions:
         d = s["date"].isoformat()
         t = TIME_OVERRIDE.get((d, s["time"]), s["time"])
@@ -125,6 +139,9 @@ def build(sessions, now):
         for i, mt in enumerate(ms):
             rnd = ROUND_NL[mt["round"]]
             a, b = mt["p1"], mt["p2"]
+            is_nl = any(p and norm(p) in dutch for p in (a, b))
+            a = f"🇳🇱 {a}" if a and norm(a) in dutch else a
+            b = f"🇳🇱 {b}" if b and norm(b) in dutch else b
             done = mt["w1"] or mt["w2"]
             live = mt["score"] and not done and max(mt["score"]) > 0
             if not (a or b):
@@ -141,7 +158,7 @@ def build(sessions, now):
                     + "\n".join(match_line(m) for m in ms)
                     + f"\n\nBron: Wikipedia · bijgewerkt {local}")
             st = start + slot * i
-            L += ["BEGIN:VEVENT", f"UID:darts-wk-2027-match-{mt['no']:03d}@wk-darts",
+            L = ["BEGIN:VEVENT", f"UID:darts-wk-2027-match-{mt['no']:03d}@wk-darts",
                   f"DTSTAMP:{stamp}", f"LAST-MODIFIED:{stamp}",
                   f"DTSTART:{st.strftime('%Y%m%dT%H%M%SZ')}",
                   f"DTEND:{(st + slot).strftime('%Y%m%dT%H%M%SZ')}",
@@ -149,19 +166,33 @@ def build(sessions, now):
                   f"DESCRIPTION:{esc(desc)}"]
             if i == 0:
                 L += ["BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:Darts begint", "TRIGGER:-PT15M", "END:VALARM"]
+            if is_nl:
+                L.append("COLOR:orange")
             L.append("END:VEVENT")
+            (nl_ev if is_nl else main_ev).extend(L)
+    return calendar("Darts WK 2027 (live)", main_ev), calendar("Darts WK 2027 🇳🇱", nl_ev)
+
+
+def calendar(name, events):
+    L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//darts-wk-2027//live//NL", "CALSCALE:GREGORIAN",
+         "METHOD:PUBLISH", f"X-WR-CALNAME:{name}", f"NAME:{name}", "X-WR-TIMEZONE:Europe/Amsterdam",
+         "X-PUBLISHED-TTL:PT15M", "REFRESH-INTERVAL;VALUE=DURATION:PT15M"]
+    if "🇳🇱" in name:
+        L += ["X-APPLE-CALENDAR-COLOR:#FF7F00", "COLOR:orange"]
+    L += events
     L.append("END:VCALENDAR")
     return "\r\n".join(fold(x) for x in L) + "\r\n"
 
 
 def main():
-    text = open(sys.argv[1]).read() if len(sys.argv) > 1 else fetch_schedule()
-    sessions = parse(text)
+    sessions = parse(fetch_section("Schedule"))
     validate(sessions)
-    ics = build(sessions, datetime.now(timezone.utc))
-    with open(OUT, "w", newline="") as f:
-        f.write(ics)
-    print(f"wrote {OUT}: {len(sessions)} sessions")
+    dutch = dutch_players(fetch_section("List of qualifiers"))
+    main_ics, nl_ics = build(sessions, datetime.now(timezone.utc), dutch)
+    for path, ics in ((OUT, main_ics), (OUT_NL, nl_ics)):
+        with open(path, "w", newline="") as f:
+            f.write(ics)
+        print(f"wrote {path}: {ics.count('BEGIN:VEVENT')} events")
 
 
 if __name__ == "__main__":
