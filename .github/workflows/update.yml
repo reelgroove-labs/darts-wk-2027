@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  pages: write
 
 concurrency:
   group: update
@@ -33,3 +34,7 @@ jobs:
           git add docs/
           git commit -m "Update scores"
           git push
+          # Make sure Pages rebuilds even if a bot push does not trigger it.
+          gh api repos/${{ github.repository }}/pages/builds -X POST || true
+        env:
+          GH_TOKEN: ${{ github.token }}
