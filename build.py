@@ -119,34 +119,37 @@ def build(sessions, now):
         t = TIME_OVERRIDE.get((d, s["time"]), s["time"])
         start = datetime.fromisoformat(f"{d}T{t}")  # GMT == UTC in Dec/Jan
         ms = s["matches"]
-        rounds = []
-        for mt in ms:
-            if ROUND_NL[mt["round"]] not in rounds:
-                rounds.append(ROUND_NL[mt["round"]])
         sess = "middag" if start.hour < 17 else "avond"
-        done = sum(1 for mt in ms if mt["w1"] or mt["w2"])
-        if len(ms) <= 2 and any(mt["p1"] for mt in ms):
-            parts = []
-            for mt in ms:
-                sc = f" ({mt['score'][0]}–{mt['score'][1]})" if mt["score"] and (mt["w1"] or mt["w2"] or max(mt["score"]) > 0) else ""
-                parts.append(f"{mt['p1'] or '?'} – {mt['p2'] or '?'}{sc}")
-            summary = f"🎯 {' + '.join(rounds)}: " + " | ".join(parts)
-        else:
-            summary = f"🎯 Darts WK – {' + '.join(rounds)} ({sess})"
-            if done == len(ms):
-                summary += " ✅"
-            elif done:
-                summary += f" {done}/{len(ms)}"
-        desc = "\n".join(match_line(mt) for mt in ms)
-        desc += f"\n\nBron: Wikipedia · bijgewerkt {local}"
-        L += ["BEGIN:VEVENT", f"UID:darts-wk-2027-{d.replace('-', '')}-{sess}@wk-darts",
-              f"DTSTAMP:{stamp}", f"LAST-MODIFIED:{stamp}",
-              f"DTSTART:{start.strftime('%Y%m%dT%H%M%SZ')}",
-              f"DTEND:{(start + timedelta(hours=3.5 if ms[0]['round'] == 'F' else 4)).strftime('%Y%m%dT%H%M%SZ')}",
-              f"SUMMARY:{esc(summary)}", "LOCATION:Alexandra Palace\\, Londen",
-              f"DESCRIPTION:{esc(desc)}",
-              "BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:Darts begint", "TRIGGER:-PT15M", "END:VALARM",
-              "END:VEVENT"]
+        total = timedelta(hours=3.5 if ms[0]["round"] == "F" else 4)
+        slot = total / len(ms)  # matches are played back to back; times are estimates
+        for i, mt in enumerate(ms):
+            rnd = ROUND_NL[mt["round"]]
+            a, b = mt["p1"], mt["p2"]
+            done = mt["w1"] or mt["w2"]
+            live = mt["score"] and not done and max(mt["score"]) > 0
+            if not (a or b):
+                summary = f"🎯 {rnd}: nog onbekend"
+            elif done or live:
+                x, y = mt["score"]
+                summary = f"{'✅' if done else '🔴'} {a or '?'} {x}–{y} {b or '?'}"
+            else:
+                summary = f"🎯 {a or '?'} – {b or '?'}"
+            if mt["round"] in ("QF", "SF", "F") and (a or b):
+                summary += f" ({rnd})"
+            first = "eerste wedstrijd van de sessie" if i == 0 else f"wedstrijd {i + 1} van {len(ms)}, starttijd geschat"
+            desc = (f"{rnd} · {sess}sessie · {first}\n\nSessie:\n"
+                    + "\n".join(match_line(m) for m in ms)
+                    + f"\n\nBron: Wikipedia · bijgewerkt {local}")
+            st = start + slot * i
+            L += ["BEGIN:VEVENT", f"UID:darts-wk-2027-match-{mt['no']:03d}@wk-darts",
+                  f"DTSTAMP:{stamp}", f"LAST-MODIFIED:{stamp}",
+                  f"DTSTART:{st.strftime('%Y%m%dT%H%M%SZ')}",
+                  f"DTEND:{(st + slot).strftime('%Y%m%dT%H%M%SZ')}",
+                  f"SUMMARY:{esc(summary)}", "LOCATION:Alexandra Palace\\, Londen",
+                  f"DESCRIPTION:{esc(desc)}"]
+            if i == 0:
+                L += ["BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:Darts begint", "TRIGGER:-PT15M", "END:VALARM"]
+            L.append("END:VEVENT")
     L.append("END:VCALENDAR")
     return "\r\n".join(fold(x) for x in L) + "\r\n"
 
