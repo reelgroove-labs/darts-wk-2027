@@ -12,8 +12,8 @@ X-APPLE-CALENDAR-COLOR:#FF7F00
 COLOR:orange
 BEGIN:VEVENT
 UID:darts-wk-2027-match-003@wk-darts
-DTSTAMP:20261216T234809Z
-LAST-MODIFIED:20261216T234809Z
+DTSTAMP:20261217T045056Z
+LAST-MODIFIED:20261217T045056Z
 DTSTART:20261211T210000Z
 DTEND:20261211T220000Z
 SUMMARY:✅ Luke Littler 3–0 🇳🇱 Christian Kist
@@ -21,13 +21,13 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · avondsessie · wedstrijd 3 van 4\, starttijd gescha
  t\n\nSessie:\n✅ Joe Cullen 3–1 Tommy Morris\n✅ Max Hopp 3–2 Greg R
  itchie\n✅ Luke Littler 3–0 Christian Kist\n✅ Jeffrey de Graaf 3–0 
- David Fidler\n\nBron: Wikipedia · bijgewerkt 17-12 00:48
+ David Fidler\n\nBron: Wikipedia · bijgewerkt 17-12 05:50
 COLOR:orange
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-005@wk-darts
-DTSTAMP:20261216T234809Z
-LAST-MODIFIED:20261216T234809Z
+DTSTAMP:20261217T045056Z
+LAST-MODIFIED:20261217T045056Z
 DTSTART:20261212T123000Z
 DTEND:20261212T133000Z
 SUMMARY:✅ Scott Williams 3–0 🇳🇱 Jeffrey de Zwaan
@@ -35,7 +35,7 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · middagsessie · eerste wedstrijd van de sessie\n\nS
  essie:\n✅ Scott Williams 3–0 Jeffrey de Zwaan\n✅ Cameron Menzies 0
  –3 Jack Drayton\n✅ Callan Rydz 3–0 Kaya Baysal\n✅ Wessel Nijman 3
- –2 Jamai van den Herik\n\nBron: Wikipedia · bijgewerkt 17-12 00:48
+ –2 Jamai van den Herik\n\nBron: Wikipedia · bijgewerkt 17-12 05:50
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Darts begint
@@ -45,8 +45,8 @@ COLOR:orange
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-008@wk-darts
-DTSTAMP:20261216T234809Z
-LAST-MODIFIED:20261216T234809Z
+DTSTAMP:20261217T045056Z
+LAST-MODIFIED:20261217T045056Z
 DTSTART:20261212T153000Z
 DTEND:20261212T163000Z
 SUMMARY:✅ 🇳🇱 Wessel Nijman 3–2 🇳🇱 Jamai van den Herik
@@ -54,13 +54,13 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · middagsessie · wedstrijd 4 van 4\, starttijd gesch
  at\n\nSessie:\n✅ Scott Williams 3–0 Jeffrey de Zwaan\n✅ Cameron Menz
  ies 0–3 Jack Drayton\n✅ Callan Rydz 3–0 Kaya Baysal\n✅ Wessel Nijm
- an 3–2 Jamai van den Herik\n\nBron: Wikipedia · bijgewerkt 17-12 00:48
+ an 3–2 Jamai van den Herik\n\nBron: Wikipedia · bijgewerkt 17-12 05:50
 COLOR:orange
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-009@wk-darts
-DTSTAMP:20261216T234809Z
-LAST-MODIFIED:20261216T234809Z
+DTSTAMP:20261217T045056Z
+LAST-MODIFIED:20261217T045056Z
 DTSTART:20261212T190000Z
 DTEND:20261212T200000Z
 SUMMARY:✅ 🇳🇱 Maik Kuivenhoven 2–3 Adam Sevada
@@ -68,7 +68,7 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · avondsessie · eerste wedstrijd van de sessie\n\nSe
  ssie:\n✅ Maik Kuivenhoven 2–3 Adam Sevada\n✅ Niels Zonneveld 3–0 G
  ary Mawson\n✅ James Wade 0–3 Beau Greaves\n✅ Gabriel Clemens 3–2 M
- al Cuming\n\nBron: Wikipedia · bijgewerkt 17-12 00:48
+ al Cuming\n\nBron: Wikipedia · bijgewerkt 17-12 05:50
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Darts begint
@@ -78,8 +78,8 @@ COLOR:orange
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-010@wk-darts
-DTSTAMP:20261216T234809Z
-LAST-MODIFIED:20261216T234809Z
+DTSTAMP:20261217T045056Z
+LAST-MODIFIED:20261217T045056Z
 DTSTART:20261212T200000Z
 DTEND:20261212T210000Z
 SUMMARY:✅ 🇳🇱 Niels Zonneveld 3–0 Gary Mawson
@@ -87,13 +87,13 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · avondsessie · wedstrijd 2 van 4\, starttijd gescha
  t\n\nSessie:\n✅ Maik Kuivenhoven 2–3 Adam Sevada\n✅ Niels Zonneveld 
  3–0 Gary Mawson\n✅ James Wade 0–3 Beau Greaves\n✅ Gabriel Clemens 
- 3–2 Mal Cuming\n\nBron: Wikipedia · bijgewerkt 17-12 00:48
+ 3–2 Mal Cuming\n\nBron: Wikipedia · bijgewerkt 17-12 05:50
 COLOR:orange
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-019@wk-darts
-DTSTAMP:20261216T234809Z
-LAST-MODIFIED:20261216T234809Z
+DTSTAMP:20261217T045056Z
+LAST-MODIFIED:20261217T045056Z
 DTSTART:20261213T210000Z
 DTEND:20261213T220000Z
 SUMMARY:✅ 🇳🇱 Gian van Veen 3–0 Fred Krueger
@@ -101,13 +101,13 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · avondsessie · wedstrijd 3 van 4\, starttijd gescha
  t\n\nSessie:\n✅ Madars Razma 1–3 Paolo Nebrida\n✅ Lukas Wenig 3–0 
  Vicky Pruim\n✅ Gian van Veen 3–0 Fred Krueger\n✅ Gary Anderson 3–0
-  Jurjen van der Velde\n\nBron: Wikipedia · bijgewerkt 17-12 00:48
+  Jurjen van der Velde\n\nBron: Wikipedia · bijgewerkt 17-12 05:50
 COLOR:orange
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-027@wk-darts
-DTSTAMP:20261216T234809Z
-LAST-MODIFIED:20261216T234809Z
+DTSTAMP:20261217T045056Z
+LAST-MODIFIED:20261217T045056Z
 DTSTART:20261215T143000Z
 DTEND:20261215T153000Z
 SUMMARY:✅ Alan Soutar 3–0 🇳🇱 Alexander Merkx
@@ -115,13 +115,13 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · middagsessie · wedstrijd 3 van 4\, starttijd gesch
  at\n\nSessie:\n✅ Justin Hood 3–1 Daniel Larsson\n✅ Daryl Gurney 3–
  0 András Borbély\n✅ Alan Soutar 3–0 Alexander Merkx\n✅ Ryan Searle
-  3–2 Tom Sykes\n\nBron: Wikipedia · bijgewerkt 17-12 00:48
+  3–2 Tom Sykes\n\nBron: Wikipedia · bijgewerkt 17-12 05:50
 COLOR:orange
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-035@wk-darts
-DTSTAMP:20261216T234809Z
-LAST-MODIFIED:20261216T234809Z
+DTSTAMP:20261217T045056Z
+LAST-MODIFIED:20261217T045056Z
 DTSTART:20261216T143000Z
 DTEND:20261216T153000Z
 SUMMARY:✅ 🇳🇱 Kevin Doets 3–0 Dawid Herberg
@@ -129,13 +129,13 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · middagsessie · wedstrijd 3 van 4\, starttijd gesch
  at\n\nSessie:\n✅ Sebastian Białecki 1–3 Christian Perez\n✅ Rob Owen
   3–0 David Cameron\n✅ Kevin Doets 3–0 Dawid Herberg\n✅ Josh Rock 1
- –3 Adam Gawlas\n\nBron: Wikipedia · bijgewerkt 17-12 00:48
+ –3 Adam Gawlas\n\nBron: Wikipedia · bijgewerkt 17-12 05:50
 COLOR:orange
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-038@wk-darts
-DTSTAMP:20261216T234809Z
-LAST-MODIFIED:20261216T234809Z
+DTSTAMP:20261217T045056Z
+LAST-MODIFIED:20261217T045056Z
 DTSTART:20261216T200000Z
 DTEND:20261216T210000Z
 SUMMARY:✅ 🇳🇱 Raymond van Barneveld 3–1 Gemma Hayter
@@ -143,13 +143,13 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · avondsessie · wedstrijd 2 van 4\, starttijd gescha
  t\n\nSessie:\n✅ Karel Sedláček 3–0 David Munyua\n✅ Raymond van Bar
  neveld 3–1 Gemma Hayter\n✅ Luke Humphries 3–0 Owen Bates\n✅ Niko S
- pringer 3–2 Tom Bissell\n\nBron: Wikipedia · bijgewerkt 17-12 00:48
+ pringer 3–2 Tom Bissell\n\nBron: Wikipedia · bijgewerkt 17-12 05:50
 COLOR:orange
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-041@wk-darts
-DTSTAMP:20261216T234809Z
-LAST-MODIFIED:20261216T234809Z
+DTSTAMP:20261217T045056Z
+LAST-MODIFIED:20261217T045056Z
 DTSTART:20261217T123000Z
 DTEND:20261217T133000Z
 SUMMARY:🎯 Mensur Suljović – 🇳🇱 Stef Kosters
@@ -158,7 +158,7 @@ DESCRIPTION:Ronde 1 · middagsessie · eerste wedstrijd van de sessie\n\nS
  essie:\n▫️ Mensur Suljović – Stef Kosters\n▫️ Ritchie Edhouse 
  – Darius Labanauskas\n▫️ Dirk van Duijvenbode – Rudie van Staden\n
  ▫️ Stephen Bunting – Motomu Sakai\n\nBron: Wikipedia · bijgewerkt 1
- 7-12 00:48
+ 7-12 05:50
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Darts begint
@@ -168,8 +168,8 @@ COLOR:orange
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-043@wk-darts
-DTSTAMP:20261216T234809Z
-LAST-MODIFIED:20261216T234809Z
+DTSTAMP:20261217T045056Z
+LAST-MODIFIED:20261217T045056Z
 DTSTART:20261217T143000Z
 DTEND:20261217T153000Z
 SUMMARY:🎯 🇳🇱 Dirk van Duijvenbode – Rudie van Staden
@@ -178,13 +178,13 @@ DESCRIPTION:Ronde 1 · middagsessie · wedstrijd 3 van 4\, starttijd gesch
  at\n\nSessie:\n▫️ Mensur Suljović – Stef Kosters\n▫️ Ritchie Ed
  house – Darius Labanauskas\n▫️ Dirk van Duijvenbode – Rudie van St
  aden\n▫️ Stephen Bunting – Motomu Sakai\n\nBron: Wikipedia · bijgew
- erkt 17-12 00:48
+ erkt 17-12 05:50
 COLOR:orange
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-046@wk-darts
-DTSTAMP:20261216T234809Z
-LAST-MODIFIED:20261216T234809Z
+DTSTAMP:20261217T045056Z
+LAST-MODIFIED:20261217T045056Z
 DTSTART:20261217T200000Z
 DTEND:20261217T210000Z
 SUMMARY:🎯 🇳🇱 Jermaine Wattimena – Jesús Sálate
@@ -192,13 +192,13 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · avondsessie · wedstrijd 2 van 4\, starttijd gescha
  t\n\nSessie:\n▫️ Bradley Brooks – Paul Krohne\n▫️ Jermaine Watti
  mena – Jesús Sálate\n▫️ Gerwyn Price – Raymond Smith\n▫️ Ric
- ky Evans – Darryl Pilgrim\n\nBron: Wikipedia · bijgewerkt 17-12 00:48
+ ky Evans – Darryl Pilgrim\n\nBron: Wikipedia · bijgewerkt 17-12 05:50
 COLOR:orange
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-055@wk-darts
-DTSTAMP:20261216T234809Z
-LAST-MODIFIED:20261216T234809Z
+DTSTAMP:20261217T045056Z
+LAST-MODIFIED:20261217T045056Z
 DTSTART:20261218T210000Z
 DTEND:20261218T220000Z
 SUMMARY:🎯 🇳🇱 Michael van Gerwen – José Marquês
@@ -206,14 +206,14 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · avondsessie · wedstrijd 3 van 4\, starttijd gescha
  t\n\nSessie:\n▫️ Mickey Mansell – Cam Crabtree\n▫️ Keane Barry 
  – Fallon Sherrock\n▫️ Michael van Gerwen – José Marquês\n▫️ 
- William O’Connor – Lihao Wen\n\nBron: Wikipedia · bijgewerkt 17-12 00
- :48
+ William O’Connor – Lihao Wen\n\nBron: Wikipedia · bijgewerkt 17-12 05
+ :50
 COLOR:orange
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-057@wk-darts
-DTSTAMP:20261216T234809Z
-LAST-MODIFIED:20261216T234809Z
+DTSTAMP:20261217T045056Z
+LAST-MODIFIED:20261217T045056Z
 DTSTART:20261219T123000Z
 DTEND:20261219T133000Z
 SUMMARY:🎯 🇳🇱 Richard Veenstra – Man Lok Leung
@@ -221,7 +221,7 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · middagsessie · eerste wedstrijd van de sessie\n\nS
  essie:\n▫️ Richard Veenstra – Man Lok Leung\n▫️ Dave Chisnall 
  – Lisa Ashton\n▫️ Krzysztof Ratajski – Jim Long\n▫️ Danny Nopp
- ert – Brayden Hall\n\nBron: Wikipedia · bijgewerkt 17-12 00:48
+ ert – Brayden Hall\n\nBron: Wikipedia · bijgewerkt 17-12 05:50
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Darts begint
@@ -231,8 +231,8 @@ COLOR:orange
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-060@wk-darts
-DTSTAMP:20261216T234809Z
-LAST-MODIFIED:20261216T234809Z
+DTSTAMP:20261217T045056Z
+LAST-MODIFIED:20261217T045056Z
 DTSTART:20261219T153000Z
 DTEND:20261219T163000Z
 SUMMARY:🎯 🇳🇱 Danny Noppert – Brayden Hall
@@ -240,13 +240,13 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · middagsessie · wedstrijd 4 van 4\, starttijd gesch
  at\n\nSessie:\n▫️ Richard Veenstra – Man Lok Leung\n▫️ Dave Chis
  nall – Lisa Ashton\n▫️ Krzysztof Ratajski – Jim Long\n▫️ Danny
-  Noppert – Brayden Hall\n\nBron: Wikipedia · bijgewerkt 17-12 00:48
+  Noppert – Brayden Hall\n\nBron: Wikipedia · bijgewerkt 17-12 05:50
 COLOR:orange
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-063@wk-darts
-DTSTAMP:20261216T234809Z
-LAST-MODIFIED:20261216T234809Z
+DTSTAMP:20261217T045056Z
+LAST-MODIFIED:20261217T045056Z
 DTSTART:20261219T210000Z
 DTEND:20261219T220000Z
 SUMMARY:🎯 Nathan Aspinall – 🇳🇱 Jimmy van Schie
@@ -254,7 +254,7 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · avondsessie · wedstrijd 3 van 4\, starttijd gescha
  t\n\nSessie:\n▫️ Mike De Decker – Nitin Kumar\n▫️ Ricardo Pietre
  czko – Daniel Klose\n▫️ Nathan Aspinall – Jimmy van Schie\n▫️ 
- Luke Woodhouse – Ben Robb\n\nBron: Wikipedia · bijgewerkt 17-12 00:48
+ Luke Woodhouse – Ben Robb\n\nBron: Wikipedia · bijgewerkt 17-12 05:50
 COLOR:orange
 END:VEVENT
 END:VCALENDAR
