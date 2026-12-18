@@ -43,12 +43,32 @@ function section(text, name) {
 
 const norm = (n) => n.toLowerCase().replace(/[^a-z]/g, "");
 
-function dutchPlayers(text) {
-  const out = new Set();
-  for (const m of text.matchAll(/\{\{flagathlete\|\[\[(?:[^|\]]*\|)?([^\]]*)\]\]\|NED\}\}/g)) out.add(norm(m[1]));
-  for (const m of text.matchAll(/\{\{flagathlete\|([^\[|{}]+)\|NED\}\}/g)) out.add(norm(m[1]));
-  if (out.size < 10) throw new Error(`only ${out.size} Dutch players found`);
-  return out;
+// The field is fixed, so this does not depend on how Wikipedia marks nationalities.
+const DUTCH = new Set([
+  "Gian van Veen", "Michael van Gerwen", "Wessel Nijman", "Danny Noppert",
+  "Kevin Doets", "Jermaine Wattimena", "Dirk van Duijvenbode", "Niels Zonneveld",
+  "Maik Kuivenhoven", "Richard Veenstra", "Christian Kist", "Jimmy van Schie",
+  "Raymond van Barneveld", "Alexander Merkx", "Jamai van den Herik", "Stef Kosters",
+  "Jeffrey de Zwaan", "Jurjen van der Velde",
+].map(norm));
+
+// Turn {{PDCFlag|Name|avg=96.96|b=1}} into plain (bold if b=1) text.
+// Must run before splitting on "||": editors sometimes leave an empty parameter in the template.
+function unwrapFlags(line) {
+  return line.replace(/\{\{\s*PDCFlag\s*\|([^{}]*)\}\}/g, (_, body) => {
+    let name = "", won = false;
+    for (const part of body.split("|")) {
+      const eq = part.indexOf("=");
+      if (eq < 0) {
+        if (!name && /\p{L}/u.test(part) && !/^\s*avg\b/.test(part)) name = part.trim();
+        continue;
+      }
+      const key = part.slice(0, eq).trim(), val = part.slice(eq + 1).trim();
+      if (key === "txt") name = val;
+      else if (key === "b") won = val === "1";
+    }
+    return won && name ? `'''${name}'''` : name;
+  });
 }
 
 function cleanPlayer(cell) {
@@ -60,7 +80,7 @@ function cleanPlayer(cell) {
     .replace(/\[\[(?:[^|\]]*\|)?([^\]]*)\]\]/g, "$1")
     .trim()
     .replace(/\s+\d{2,3}\.\d{2}\s*$/, "");
-  return [cell.trim(), won];
+  return [cell.replace(/^[\s']+|[\s']+$/g, ""), won]; // editors sometimes leave a stray quote
 }
 
 function cleanScore(cell) {
@@ -71,7 +91,8 @@ function cleanScore(cell) {
 function parse(text) {
   const sessions = [];
   let date = null, cur = null, rnd = null;
-  for (const line of text.split("\n")) {
+  for (const raw of text.split("\n")) {
+    const line = unwrapFlags(raw);
     let m = line.match(/title=\w+, (\d{1,2}) (\w+) (\d{4})/);
     if (m && line.includes("hidden begin")) {
       date = `${m[3]}-${String(MONTHS.indexOf(m[2]) + 1).padStart(2, "0")}-${m[1].padStart(2, "0")}`;
@@ -102,6 +123,9 @@ function validate(sessions) {
   if (nos.length !== 127 || nos.some((n, i) => n !== i + 1)) throw new Error("match numbers not 1..127");
   if (sessions.some((s) => !s.date || s.date < "2026-12-11" || s.date > "2027-01-03")) throw new Error("date out of range");
   if (sessions.some((s) => s.matches.some((m) => !ROUND_NL[m.round]))) throw new Error("unknown round");
+  // Guards against a changed player-name layout: never serve a feed that lost its names or results.
+  const bad = sessions.flatMap((s) => s.matches).find((m) => (m.round === "1" || m.score) && !(m.p1 && m.p2));
+  if (bad) throw new Error(`match ${bad.no}: player name missing`);
 }
 
 const esc = (s) => s.replaceAll("\\", "\\\\").replaceAll(";", "\;").replaceAll(",", "\\,").replaceAll("\n", "\\n");
@@ -197,10 +221,9 @@ export default {
     try {
       const page = await fetchPage();
       const schedule = section(page, "Schedule");
-      const qualifiers = section(page, "List of qualifiers");
       const sessions = parse(schedule);
       validate(sessions);
-      const cals = build(sessions, new Date(), dutchPlayers(qualifiers));
+      const cals = build(sessions, new Date(), DUTCH);
       return new Response(cals[which], { headers: { ...headers, "x-source": "wikipedia" } });
     } catch (err) {
       const r = await fetch(FALLBACK + path.slice(1));

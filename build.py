@@ -34,15 +34,34 @@ def norm(name):
     return re.sub(r"[^a-z]", "", name.lower())
 
 
-def dutch_players(text):
-    """Names (normalised) of players listed with NED in the qualifiers list."""
-    out = set()
-    for m in re.finditer(r"\{\{flagathlete\|\[\[(?:[^|\]]*\|)?([^\]]*)\]\]\|NED\}\}", text):
-        out.add(norm(m.group(1)))
-    for m in re.finditer(r"\{\{flagathlete\|([^\[|{}]+)\|NED\}\}", text):
-        out.add(norm(m.group(1)))
-    assert len(out) >= 10, f"only {len(out)} Dutch players found"
-    return out
+# The field is fixed, so this does not depend on how Wikipedia marks nationalities.
+DUTCH = {norm(n) for n in (
+    "Gian van Veen", "Michael van Gerwen", "Wessel Nijman", "Danny Noppert",
+    "Kevin Doets", "Jermaine Wattimena", "Dirk van Duijvenbode", "Niels Zonneveld",
+    "Maik Kuivenhoven", "Richard Veenstra", "Christian Kist", "Jimmy van Schie",
+    "Raymond van Barneveld", "Alexander Merkx", "Jamai van den Herik", "Stef Kosters",
+    "Jeffrey de Zwaan", "Jurjen van der Velde",
+)}
+
+
+def unwrap_flags(line):
+    """Turn {{PDCFlag|Name|avg=96.96|b=1}} into plain (bold if b=1) text.
+
+    Must run before splitting on "||": editors sometimes leave an empty parameter in the template.
+    """
+    def repl(m):
+        name, won = "", False
+        for part in m.group(1).split("|"):
+            key, eq, val = part.partition("=")
+            if not eq:
+                if not name and re.search(r"[^\W\d_]", part) and not re.match(r"\s*avg\b", part):
+                    name = part.strip()
+            elif key.strip() == "txt":
+                name = val.strip()
+            elif key.strip() == "b":
+                won = val.strip() == "1"
+        return f"'''{name}'''" if won and name else name
+    return re.sub(r"\{\{\s*PDCFlag\s*\|([^{}]*)\}\}", repl, line)
 
 
 def clean_player(cell):
@@ -53,7 +72,7 @@ def clean_player(cell):
     cell = re.sub(r"\{\{[^}]*\}\}", "", cell)
     cell = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", cell)
     cell = re.sub(r"\s+\d{2,3}\.\d{2}\s*$", "", cell.strip())
-    return cell.strip(), won
+    return cell.strip(" '"), won  # editors sometimes leave a stray quote
 
 
 def clean_score(cell):
@@ -65,6 +84,7 @@ def parse(text):
     sessions, date, cur = [], None, None
     rnd = None
     for line in text.splitlines():
+        line = unwrap_flags(line)
         m = re.search(r"title=\w+, (\d{1,2}) (\w+) (\d{4})", line)
         if m and "hidden begin" in line:
             date = datetime(int(m.group(3)), MONTHS[m.group(2)], int(m.group(1))).date()
@@ -95,6 +115,10 @@ def validate(sessions):
     lo, hi = datetime(2026, 12, 11).date(), datetime(2027, 1, 3).date()
     assert all(lo <= s["date"] <= hi for s in sessions), "date out of range"
     assert all(mt["round"] in ROUND_NL for s in sessions for mt in s["matches"]), "unknown round"
+    # Guards against a changed player-name layout: never publish a feed that lost its names or results.
+    for mt in (mt for s in sessions for mt in s["matches"]):
+        if mt["round"] == "1" or mt["score"]:
+            assert mt["p1"] and mt["p2"], f"match {mt['no']}: player name missing"
 
 
 def esc(s):
@@ -187,8 +211,7 @@ def calendar(name, events):
 def main():
     sessions = parse(fetch_section("Schedule"))
     validate(sessions)
-    dutch = dutch_players(fetch_section("List of qualifiers"))
-    main_ics, nl_ics = build(sessions, datetime.now(timezone.utc), dutch)
+    main_ics, nl_ics = build(sessions, datetime.now(timezone.utc), DUTCH)
     for path, ics in ((OUT, main_ics), (OUT_NL, nl_ics)):
         with open(path, "w", newline="") as f:
             f.write(ics)
