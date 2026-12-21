@@ -10,8 +10,8 @@ X-PUBLISHED-TTL:PT15M
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 BEGIN:VEVENT
 UID:darts-wk-2027-match-001@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261211T190000Z
 DTEND:20261211T200000Z
 SUMMARY:✅ Joe Cullen 3–1 Tommy Morris
@@ -19,7 +19,7 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · avondsessie · eerste wedstrijd van de sessie\n\nSe
  ssie:\n✅ Joe Cullen 3–1 Tommy Morris\n✅ Max Hopp 3–2 Greg Ritchie\
  n✅ Luke Littler 3–0 Christian Kist\n✅ Jeffrey de Graaf 3–0 David F
- idler\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ idler\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Darts begint
@@ -28,8 +28,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-002@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261211T200000Z
 DTEND:20261211T210000Z
 SUMMARY:✅ Max Hopp 3–2 Greg Ritchie
@@ -37,12 +37,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · avondsessie · wedstrijd 2 van 4\, starttijd gescha
  t\n\nSessie:\n✅ Joe Cullen 3–1 Tommy Morris\n✅ Max Hopp 3–2 Greg R
  itchie\n✅ Luke Littler 3–0 Christian Kist\n✅ Jeffrey de Graaf 3–0 
- David Fidler\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ David Fidler\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-004@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261211T220000Z
 DTEND:20261211T230000Z
 SUMMARY:✅ Jeffrey de Graaf 3–0 David Fidler
@@ -50,12 +50,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · avondsessie · wedstrijd 4 van 4\, starttijd gescha
  t\n\nSessie:\n✅ Joe Cullen 3–1 Tommy Morris\n✅ Max Hopp 3–2 Greg R
  itchie\n✅ Luke Littler 3–0 Christian Kist\n✅ Jeffrey de Graaf 3–0 
- David Fidler\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ David Fidler\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-006@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261212T133000Z
 DTEND:20261212T143000Z
 SUMMARY:✅ Cameron Menzies 0–3 Jack Drayton
@@ -63,12 +63,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · middagsessie · wedstrijd 2 van 4\, starttijd gesch
  at\n\nSessie:\n✅ Scott Williams 3–0 Jeffrey de Zwaan\n✅ Cameron Menz
  ies 0–3 Jack Drayton\n✅ Callan Rydz 3–0 Kaya Baysal\n✅ Wessel Nijm
- an 3–2 Jamai van den Herik\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ an 3–2 Jamai van den Herik\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-007@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261212T143000Z
 DTEND:20261212T153000Z
 SUMMARY:✅ Callan Rydz 3–0 Kaya Baysal
@@ -76,12 +76,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · middagsessie · wedstrijd 3 van 4\, starttijd gesch
  at\n\nSessie:\n✅ Scott Williams 3–0 Jeffrey de Zwaan\n✅ Cameron Menz
  ies 0–3 Jack Drayton\n✅ Callan Rydz 3–0 Kaya Baysal\n✅ Wessel Nijm
- an 3–2 Jamai van den Herik\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ an 3–2 Jamai van den Herik\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-011@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261212T210000Z
 DTEND:20261212T220000Z
 SUMMARY:✅ James Wade 0–3 Beau Greaves
@@ -89,12 +89,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · avondsessie · wedstrijd 3 van 4\, starttijd gescha
  t\n\nSessie:\n✅ Maik Kuivenhoven 2–3 Adam Sevada\n✅ Niels Zonneveld 
  3–0 Gary Mawson\n✅ James Wade 0–3 Beau Greaves\n✅ Gabriel Clemens 
- 3–2 Mal Cuming\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ 3–2 Mal Cuming\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-012@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261212T220000Z
 DTEND:20261212T230000Z
 SUMMARY:✅ Gabriel Clemens 3–2 Mal Cuming
@@ -102,12 +102,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · avondsessie · wedstrijd 4 van 4\, starttijd gescha
  t\n\nSessie:\n✅ Maik Kuivenhoven 2–3 Adam Sevada\n✅ Niels Zonneveld 
  3–0 Gary Mawson\n✅ James Wade 0–3 Beau Greaves\n✅ Gabriel Clemens 
- 3–2 Mal Cuming\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ 3–2 Mal Cuming\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-013@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261213T123000Z
 DTEND:20261213T133000Z
 SUMMARY:✅ Ian White 3–0 Kam Weng Cheng
@@ -115,7 +115,7 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · middagsessie · eerste wedstrijd van de sessie\n\nS
  essie:\n✅ Ian White 3–0 Kam Weng Cheng\n✅ Connor Scutt 3–1 Carl Wi
  lson\n✅ Andrew Gilding 3–0 Lok Yin Lee\n✅ Chris Dobey 2–3 Cor Dekk
- er\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ er\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Darts begint
@@ -124,8 +124,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-014@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261213T133000Z
 DTEND:20261213T143000Z
 SUMMARY:✅ Connor Scutt 3–1 Carl Wilson
@@ -133,12 +133,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · middagsessie · wedstrijd 2 van 4\, starttijd gesch
  at\n\nSessie:\n✅ Ian White 3–0 Kam Weng Cheng\n✅ Connor Scutt 3–1 
  Carl Wilson\n✅ Andrew Gilding 3–0 Lok Yin Lee\n✅ Chris Dobey 2–3 C
- or Dekker\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ or Dekker\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-015@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261213T143000Z
 DTEND:20261213T153000Z
 SUMMARY:✅ Andrew Gilding 3–0 Lok Yin Lee
@@ -146,12 +146,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · middagsessie · wedstrijd 3 van 4\, starttijd gesch
  at\n\nSessie:\n✅ Ian White 3–0 Kam Weng Cheng\n✅ Connor Scutt 3–1 
  Carl Wilson\n✅ Andrew Gilding 3–0 Lok Yin Lee\n✅ Chris Dobey 2–3 C
- or Dekker\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ or Dekker\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-016@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261213T153000Z
 DTEND:20261213T163000Z
 SUMMARY:✅ Chris Dobey 2–3 Cor Dekker
@@ -159,12 +159,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · middagsessie · wedstrijd 4 van 4\, starttijd gesch
  at\n\nSessie:\n✅ Ian White 3–0 Kam Weng Cheng\n✅ Connor Scutt 3–1 
  Carl Wilson\n✅ Andrew Gilding 3–0 Lok Yin Lee\n✅ Chris Dobey 2–3 C
- or Dekker\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ or Dekker\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-017@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261213T190000Z
 DTEND:20261213T200000Z
 SUMMARY:✅ Madars Razma 1–3 Paolo Nebrida
@@ -172,7 +172,7 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · avondsessie · eerste wedstrijd van de sessie\n\nSe
  ssie:\n✅ Madars Razma 1–3 Paolo Nebrida\n✅ Lukas Wenig 3–0 Vicky P
  ruim\n✅ Gian van Veen 3–0 Fred Krueger\n✅ Gary Anderson 3–0 Jurjen
-  van der Velde\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+  van der Velde\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Darts begint
@@ -181,8 +181,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-018@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261213T200000Z
 DTEND:20261213T210000Z
 SUMMARY:✅ Lukas Wenig 3–0 Vicky Pruim
@@ -190,12 +190,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · avondsessie · wedstrijd 2 van 4\, starttijd gescha
  t\n\nSessie:\n✅ Madars Razma 1–3 Paolo Nebrida\n✅ Lukas Wenig 3–0 
  Vicky Pruim\n✅ Gian van Veen 3–0 Fred Krueger\n✅ Gary Anderson 3–0
-  Jurjen van der Velde\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+  Jurjen van der Velde\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-021@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261214T190000Z
 DTEND:20261214T200000Z
 SUMMARY:✅ Kim Huybrechts 0–3 Haruki Muramatsu
@@ -203,7 +203,7 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · avondsessie · eerste wedstrijd van de sessie\n\nSe
  ssie:\n✅ Kim Huybrechts 0–3 Haruki Muramatsu\n✅ Rob Cross 3–0 Dere
  k Coulson\n✅ Ross Smith 3–1 Rusty-Jake Rodriguez\n✅ Michael Smith 3
- –0 Brody Klinge\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ –0 Brody Klinge\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Darts begint
@@ -212,8 +212,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-022@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261214T200000Z
 DTEND:20261214T210000Z
 SUMMARY:✅ Rob Cross 3–0 Derek Coulson
@@ -221,12 +221,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · avondsessie · wedstrijd 2 van 4\, starttijd gescha
  t\n\nSessie:\n✅ Kim Huybrechts 0–3 Haruki Muramatsu\n✅ Rob Cross 3
  –0 Derek Coulson\n✅ Ross Smith 3–1 Rusty-Jake Rodriguez\n✅ Michael
-  Smith 3–0 Brody Klinge\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+  Smith 3–0 Brody Klinge\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-023@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261214T210000Z
 DTEND:20261214T220000Z
 SUMMARY:✅ Ross Smith 3–1 Rusty-Jake Rodriguez
@@ -234,12 +234,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · avondsessie · wedstrijd 3 van 4\, starttijd gescha
  t\n\nSessie:\n✅ Kim Huybrechts 0–3 Haruki Muramatsu\n✅ Rob Cross 3
  –0 Derek Coulson\n✅ Ross Smith 3–1 Rusty-Jake Rodriguez\n✅ Michael
-  Smith 3–0 Brody Klinge\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+  Smith 3–0 Brody Klinge\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-024@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261214T220000Z
 DTEND:20261214T230000Z
 SUMMARY:✅ Michael Smith 3–0 Brody Klinge
@@ -247,12 +247,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · avondsessie · wedstrijd 4 van 4\, starttijd gescha
  t\n\nSessie:\n✅ Kim Huybrechts 0–3 Haruki Muramatsu\n✅ Rob Cross 3
  –0 Derek Coulson\n✅ Ross Smith 3–1 Rusty-Jake Rodriguez\n✅ Michael
-  Smith 3–0 Brody Klinge\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+  Smith 3–0 Brody Klinge\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-025@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261215T123000Z
 DTEND:20261215T133000Z
 SUMMARY:✅ Justin Hood 3–1 Daniel Larsson
@@ -260,7 +260,7 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · middagsessie · eerste wedstrijd van de sessie\n\nS
  essie:\n✅ Justin Hood 3–1 Daniel Larsson\n✅ Daryl Gurney 3–0 Andr
  ás Borbély\n✅ Alan Soutar 3–0 Alexander Merkx\n✅ Ryan Searle 3–2
-  Tom Sykes\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+  Tom Sykes\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Darts begint
@@ -269,8 +269,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-026@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261215T133000Z
 DTEND:20261215T143000Z
 SUMMARY:✅ Daryl Gurney 3–0 András Borbély
@@ -278,12 +278,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · middagsessie · wedstrijd 2 van 4\, starttijd gesch
  at\n\nSessie:\n✅ Justin Hood 3–1 Daniel Larsson\n✅ Daryl Gurney 3–
  0 András Borbély\n✅ Alan Soutar 3–0 Alexander Merkx\n✅ Ryan Searle
-  3–2 Tom Sykes\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+  3–2 Tom Sykes\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-028@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261215T153000Z
 DTEND:20261215T163000Z
 SUMMARY:✅ Ryan Searle 3–2 Tom Sykes
@@ -291,12 +291,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · middagsessie · wedstrijd 4 van 4\, starttijd gesch
  at\n\nSessie:\n✅ Justin Hood 3–1 Daniel Larsson\n✅ Daryl Gurney 3–
  0 András Borbély\n✅ Alan Soutar 3–0 Alexander Merkx\n✅ Ryan Searle
-  3–2 Tom Sykes\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+  3–2 Tom Sykes\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-029@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261215T190000Z
 DTEND:20261215T200000Z
 SUMMARY:✅ Cristo Reyes 1–3 Archie Self
@@ -304,7 +304,7 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · avondsessie · eerste wedstrijd van de sessie\n\nSe
  ssie:\n✅ Cristo Reyes 1–3 Archie Self\n✅ James Hurrell 2–3 Charlie
   Manby\n✅ Jonny Clayton 2–3 Joe Hunt\n✅ Damon Heta 3–2 Anton Östl
- und\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ und\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Darts begint
@@ -313,8 +313,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-030@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261215T200000Z
 DTEND:20261215T210000Z
 SUMMARY:✅ James Hurrell 2–3 Charlie Manby
@@ -322,12 +322,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · avondsessie · wedstrijd 2 van 4\, starttijd gescha
  t\n\nSessie:\n✅ Cristo Reyes 1–3 Archie Self\n✅ James Hurrell 2–3 
  Charlie Manby\n✅ Jonny Clayton 2–3 Joe Hunt\n✅ Damon Heta 3–2 Anto
- n Östlund\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ n Östlund\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-031@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261215T210000Z
 DTEND:20261215T220000Z
 SUMMARY:✅ Jonny Clayton 2–3 Joe Hunt
@@ -335,12 +335,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · avondsessie · wedstrijd 3 van 4\, starttijd gescha
  t\n\nSessie:\n✅ Cristo Reyes 1–3 Archie Self\n✅ James Hurrell 2–3 
  Charlie Manby\n✅ Jonny Clayton 2–3 Joe Hunt\n✅ Damon Heta 3–2 Anto
- n Östlund\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ n Östlund\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-032@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261215T220000Z
 DTEND:20261215T230000Z
 SUMMARY:✅ Damon Heta 3–2 Anton Östlund
@@ -348,12 +348,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · avondsessie · wedstrijd 4 van 4\, starttijd gescha
  t\n\nSessie:\n✅ Cristo Reyes 1–3 Archie Self\n✅ James Hurrell 2–3 
  Charlie Manby\n✅ Jonny Clayton 2–3 Joe Hunt\n✅ Damon Heta 3–2 Anto
- n Östlund\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ n Östlund\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-033@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261216T123000Z
 DTEND:20261216T133000Z
 SUMMARY:✅ Sebastian Białecki 1–3 Christian Perez
@@ -361,7 +361,7 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · middagsessie · eerste wedstrijd van de sessie\n\nS
  essie:\n✅ Sebastian Białecki 1–3 Christian Perez\n✅ Rob Owen 3–0 
  David Cameron\n✅ Kevin Doets 3–0 Dawid Herberg\n✅ Josh Rock 1–3 Ad
- am Gawlas\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ am Gawlas\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Darts begint
@@ -370,8 +370,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-034@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261216T133000Z
 DTEND:20261216T143000Z
 SUMMARY:✅ Rob Owen 3–0 David Cameron
@@ -379,12 +379,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · middagsessie · wedstrijd 2 van 4\, starttijd gesch
  at\n\nSessie:\n✅ Sebastian Białecki 1–3 Christian Perez\n✅ Rob Owen
   3–0 David Cameron\n✅ Kevin Doets 3–0 Dawid Herberg\n✅ Josh Rock 1
- –3 Adam Gawlas\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ –3 Adam Gawlas\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-036@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261216T153000Z
 DTEND:20261216T163000Z
 SUMMARY:✅ Josh Rock 1–3 Adam Gawlas
@@ -392,12 +392,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · middagsessie · wedstrijd 4 van 4\, starttijd gesch
  at\n\nSessie:\n✅ Sebastian Białecki 1–3 Christian Perez\n✅ Rob Owen
   3–0 David Cameron\n✅ Kevin Doets 3–0 Dawid Herberg\n✅ Josh Rock 1
- –3 Adam Gawlas\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ –3 Adam Gawlas\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-037@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261216T190000Z
 DTEND:20261216T200000Z
 SUMMARY:✅ Karel Sedláček 3–0 David Munyua
@@ -405,7 +405,7 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · avondsessie · eerste wedstrijd van de sessie\n\nSe
  ssie:\n✅ Karel Sedláček 3–0 David Munyua\n✅ Raymond van Barneveld 
  3–1 Gemma Hayter\n✅ Luke Humphries 3–0 Owen Bates\n✅ Niko Springer
-  3–2 Tom Bissell\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+  3–2 Tom Bissell\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Darts begint
@@ -414,8 +414,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-039@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261216T210000Z
 DTEND:20261216T220000Z
 SUMMARY:✅ Luke Humphries 3–0 Owen Bates
@@ -423,12 +423,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · avondsessie · wedstrijd 3 van 4\, starttijd gescha
  t\n\nSessie:\n✅ Karel Sedláček 3–0 David Munyua\n✅ Raymond van Bar
  neveld 3–1 Gemma Hayter\n✅ Luke Humphries 3–0 Owen Bates\n✅ Niko S
- pringer 3–2 Tom Bissell\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ pringer 3–2 Tom Bissell\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-040@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261216T220000Z
 DTEND:20261216T230000Z
 SUMMARY:✅ Niko Springer 3–2 Tom Bissell
@@ -436,12 +436,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · avondsessie · wedstrijd 4 van 4\, starttijd gescha
  t\n\nSessie:\n✅ Karel Sedláček 3–0 David Munyua\n✅ Raymond van Bar
  neveld 3–1 Gemma Hayter\n✅ Luke Humphries 3–0 Owen Bates\n✅ Niko S
- pringer 3–2 Tom Bissell\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ pringer 3–2 Tom Bissell\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-042@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261217T133000Z
 DTEND:20261217T143000Z
 SUMMARY:✅ Ritchie Edhouse 3–1 Darius Labanauskas
@@ -450,12 +450,12 @@ DESCRIPTION:Ronde 1 · middagsessie · wedstrijd 2 van 4\, starttijd gesch
  at\n\nSessie:\n✅ Mensur Suljović 3–0 Stef Kosters\n✅ Ritchie Edhous
  e 3–1 Darius Labanauskas\n✅ Dirk van Duijvenbode 3–1 Rudie van Stade
  n\n✅ Stephen Bunting 3–0 Motomu Sakai\n\nBron: Wikipedia · bijgewerkt
-  21-12 08:40
+  21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-044@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261217T153000Z
 DTEND:20261217T163000Z
 SUMMARY:✅ Stephen Bunting 3–0 Motomu Sakai
@@ -464,12 +464,12 @@ DESCRIPTION:Ronde 1 · middagsessie · wedstrijd 4 van 4\, starttijd gesch
  at\n\nSessie:\n✅ Mensur Suljović 3–0 Stef Kosters\n✅ Ritchie Edhous
  e 3–1 Darius Labanauskas\n✅ Dirk van Duijvenbode 3–1 Rudie van Stade
  n\n✅ Stephen Bunting 3–0 Motomu Sakai\n\nBron: Wikipedia · bijgewerkt
-  21-12 08:40
+  21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-045@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261217T190000Z
 DTEND:20261217T200000Z
 SUMMARY:✅ Bradley Brooks 3–2 Paul Krohne
@@ -477,7 +477,7 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · avondsessie · eerste wedstrijd van de sessie\n\nSe
  ssie:\n✅ Bradley Brooks 3–2 Paul Krohne\n✅ Jermaine Wattimena 3–0 
  Jesús Sálate\n✅ Gerwyn Price 2–3 Raymond Smith\n✅ Ricky Evans 3–
- 0 Darryl Pilgrim\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ 0 Darryl Pilgrim\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Darts begint
@@ -486,8 +486,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-047@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261217T210000Z
 DTEND:20261217T220000Z
 SUMMARY:✅ Gerwyn Price 2–3 Raymond Smith
@@ -495,12 +495,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · avondsessie · wedstrijd 3 van 4\, starttijd gescha
  t\n\nSessie:\n✅ Bradley Brooks 3–2 Paul Krohne\n✅ Jermaine Wattimena
   3–0 Jesús Sálate\n✅ Gerwyn Price 2–3 Raymond Smith\n✅ Ricky Eva
- ns 3–0 Darryl Pilgrim\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ ns 3–0 Darryl Pilgrim\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-048@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261217T220000Z
 DTEND:20261217T230000Z
 SUMMARY:✅ Ricky Evans 3–0 Darryl Pilgrim
@@ -508,12 +508,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · avondsessie · wedstrijd 4 van 4\, starttijd gescha
  t\n\nSessie:\n✅ Bradley Brooks 3–2 Paul Krohne\n✅ Jermaine Wattimena
   3–0 Jesús Sálate\n✅ Gerwyn Price 2–3 Raymond Smith\n✅ Ricky Eva
- ns 3–0 Darryl Pilgrim\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ ns 3–0 Darryl Pilgrim\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-049@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261218T123000Z
 DTEND:20261218T133000Z
 SUMMARY:✅ Brendan Dolan 2–3 Ryuta Arihara
@@ -521,7 +521,7 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · middagsessie · eerste wedstrijd van de sessie\n\nS
  essie:\n✅ Brendan Dolan 2–3 Ryuta Arihara\n✅ Ryan Joyce 3–2 Leon W
  eber\n✅ Peter Wright 1–3 Henry Coates\n✅ Martin Schindler 3–1 Mari
- o Vandenbogaerde\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ o Vandenbogaerde\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Darts begint
@@ -530,8 +530,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-050@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261218T133000Z
 DTEND:20261218T143000Z
 SUMMARY:✅ Ryan Joyce 3–2 Leon Weber
@@ -539,12 +539,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · middagsessie · wedstrijd 2 van 4\, starttijd gesch
  at\n\nSessie:\n✅ Brendan Dolan 2–3 Ryuta Arihara\n✅ Ryan Joyce 3–2
   Leon Weber\n✅ Peter Wright 1–3 Henry Coates\n✅ Martin Schindler 3
- –1 Mario Vandenbogaerde\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ –1 Mario Vandenbogaerde\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-051@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261218T143000Z
 DTEND:20261218T153000Z
 SUMMARY:✅ Peter Wright 1–3 Henry Coates
@@ -552,12 +552,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · middagsessie · wedstrijd 3 van 4\, starttijd gesch
  at\n\nSessie:\n✅ Brendan Dolan 2–3 Ryuta Arihara\n✅ Ryan Joyce 3–2
   Leon Weber\n✅ Peter Wright 1–3 Henry Coates\n✅ Martin Schindler 3
- –1 Mario Vandenbogaerde\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ –1 Mario Vandenbogaerde\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-052@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261218T153000Z
 DTEND:20261218T163000Z
 SUMMARY:✅ Martin Schindler 3–1 Mario Vandenbogaerde
@@ -565,12 +565,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · middagsessie · wedstrijd 4 van 4\, starttijd gesch
  at\n\nSessie:\n✅ Brendan Dolan 2–3 Ryuta Arihara\n✅ Ryan Joyce 3–2
   Leon Weber\n✅ Peter Wright 1–3 Henry Coates\n✅ Martin Schindler 3
- –1 Mario Vandenbogaerde\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ –1 Mario Vandenbogaerde\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-053@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261218T190000Z
 DTEND:20261218T200000Z
 SUMMARY:✅ Mickey Mansell 0–3 Cam Crabtree
@@ -578,7 +578,7 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · avondsessie · eerste wedstrijd van de sessie\n\nSe
  ssie:\n✅ Mickey Mansell 0–3 Cam Crabtree\n✅ Keane Barry 3–1 Fallon
   Sherrock\n✅ Michael van Gerwen 3–0 José Marquês\n✅ William O'Conn
- or 3–0 Lihao Wen\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ or 3–0 Lihao Wen\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Darts begint
@@ -587,8 +587,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-054@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261218T200000Z
 DTEND:20261218T210000Z
 SUMMARY:✅ Keane Barry 3–1 Fallon Sherrock
@@ -596,12 +596,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · avondsessie · wedstrijd 2 van 4\, starttijd gescha
  t\n\nSessie:\n✅ Mickey Mansell 0–3 Cam Crabtree\n✅ Keane Barry 3–1
   Fallon Sherrock\n✅ Michael van Gerwen 3–0 José Marquês\n✅ William
-  O'Connor 3–0 Lihao Wen\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+  O'Connor 3–0 Lihao Wen\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-056@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261218T220000Z
 DTEND:20261218T230000Z
 SUMMARY:✅ William O'Connor 3–0 Lihao Wen
@@ -609,12 +609,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · avondsessie · wedstrijd 4 van 4\, starttijd gescha
  t\n\nSessie:\n✅ Mickey Mansell 0–3 Cam Crabtree\n✅ Keane Barry 3–1
   Fallon Sherrock\n✅ Michael van Gerwen 3–0 José Marquês\n✅ William
-  O'Connor 3–0 Lihao Wen\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+  O'Connor 3–0 Lihao Wen\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-058@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261219T133000Z
 DTEND:20261219T143000Z
 SUMMARY:✅ Dave Chisnall 3–0 Lisa Ashton
@@ -622,12 +622,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · middagsessie · wedstrijd 2 van 4\, starttijd gesch
  at\n\nSessie:\n✅ Richard Veenstra 0–3 Man Lok Leung\n✅ Dave Chisnall
   3–0 Lisa Ashton\n✅ Krzysztof Ratajski 3–0 Jim Long\n✅ Danny Noppe
- rt 3–2 Brayden Hall\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ rt 3–2 Brayden Hall\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-059@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261219T143000Z
 DTEND:20261219T153000Z
 SUMMARY:✅ Krzysztof Ratajski 3–0 Jim Long
@@ -635,12 +635,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · middagsessie · wedstrijd 3 van 4\, starttijd gesch
  at\n\nSessie:\n✅ Richard Veenstra 0–3 Man Lok Leung\n✅ Dave Chisnall
   3–0 Lisa Ashton\n✅ Krzysztof Ratajski 3–0 Jim Long\n✅ Danny Noppe
- rt 3–2 Brayden Hall\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ rt 3–2 Brayden Hall\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-061@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261219T190000Z
 DTEND:20261219T200000Z
 SUMMARY:✅ Mike De Decker 2–3 Nitin Kumar
@@ -648,7 +648,7 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · avondsessie · eerste wedstrijd van de sessie\n\nSe
  ssie:\n✅ Mike De Decker 2–3 Nitin Kumar\n✅ Ricardo Pietreczko 3–0 
  Daniel Klose\n✅ Nathan Aspinall 3–1 Jimmy van Schie\n✅ Luke Woodhous
- e 3–1 Ben Robb\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ e 3–1 Ben Robb\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Darts begint
@@ -657,8 +657,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-062@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261219T200000Z
 DTEND:20261219T210000Z
 SUMMARY:✅ Ricardo Pietreczko 3–0 Daniel Klose
@@ -666,12 +666,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · avondsessie · wedstrijd 2 van 4\, starttijd gescha
  t\n\nSessie:\n✅ Mike De Decker 2–3 Nitin Kumar\n✅ Ricardo Pietreczko
   3–0 Daniel Klose\n✅ Nathan Aspinall 3–1 Jimmy van Schie\n✅ Luke W
- oodhouse 3–1 Ben Robb\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ oodhouse 3–1 Ben Robb\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-064@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261219T220000Z
 DTEND:20261219T230000Z
 SUMMARY:✅ Luke Woodhouse 3–1 Ben Robb
@@ -679,12 +679,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 1 · avondsessie · wedstrijd 4 van 4\, starttijd gescha
  t\n\nSessie:\n✅ Mike De Decker 2–3 Nitin Kumar\n✅ Ricardo Pietreczko
   3–0 Daniel Klose\n✅ Nathan Aspinall 3–1 Jimmy van Schie\n✅ Luke W
- oodhouse 3–1 Ben Robb\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ oodhouse 3–1 Ben Robb\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-065@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261220T123000Z
 DTEND:20261220T133000Z
 SUMMARY:✅ Cor Dekker 3–1 Ian White
@@ -692,7 +692,7 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 2 · middagsessie · eerste wedstrijd van de sessie\n\nS
  essie:\n✅ Cor Dekker 3–1 Ian White\n✅ Andrew Gilding 3–1 Haruki Mu
  ramatsu\n✅ Jack Drayton 3–2 Jeffrey de Graaf\n✅ Joe Cullen 0–3 Sco
- tt Williams\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ tt Williams\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Darts begint
@@ -701,8 +701,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-066@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261220T133000Z
 DTEND:20261220T143000Z
 SUMMARY:✅ Andrew Gilding 3–1 Haruki Muramatsu
@@ -710,12 +710,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 2 · middagsessie · wedstrijd 2 van 4\, starttijd gesch
  at\n\nSessie:\n✅ Cor Dekker 3–1 Ian White\n✅ Andrew Gilding 3–1 Ha
  ruki Muramatsu\n✅ Jack Drayton 3–2 Jeffrey de Graaf\n✅ Joe Cullen 0
- –3 Scott Williams\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ –3 Scott Williams\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-067@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261220T143000Z
 DTEND:20261220T153000Z
 SUMMARY:✅ Jack Drayton 3–2 Jeffrey de Graaf
@@ -723,12 +723,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 2 · middagsessie · wedstrijd 3 van 4\, starttijd gesch
  at\n\nSessie:\n✅ Cor Dekker 3–1 Ian White\n✅ Andrew Gilding 3–1 Ha
  ruki Muramatsu\n✅ Jack Drayton 3–2 Jeffrey de Graaf\n✅ Joe Cullen 0
- –3 Scott Williams\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ –3 Scott Williams\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-068@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261220T153000Z
 DTEND:20261220T163000Z
 SUMMARY:✅ Joe Cullen 0–3 Scott Williams
@@ -736,12 +736,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 2 · middagsessie · wedstrijd 4 van 4\, starttijd gesch
  at\n\nSessie:\n✅ Cor Dekker 3–1 Ian White\n✅ Andrew Gilding 3–1 Ha
  ruki Muramatsu\n✅ Jack Drayton 3–2 Jeffrey de Graaf\n✅ Joe Cullen 0
- –3 Scott Williams\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ –3 Scott Williams\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-070@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261220T200000Z
 DTEND:20261220T210000Z
 SUMMARY:✅ Beau Greaves 3–2 Gabriel Clemens
@@ -749,12 +749,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 2 · avondsessie · wedstrijd 2 van 4\, starttijd gescha
  t\n\nSessie:\n✅ Kevin Doets 3–1 Connor Scutt\n✅ Beau Greaves 3–2 G
  abriel Clemens\n✅ Luke Littler 3–0 Adam Sevada\n✅ Jermaine Wattimena
-  3–0 Ricky Evans\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+  3–0 Ricky Evans\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-071@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261220T210000Z
 DTEND:20261220T220000Z
 SUMMARY:✅ Luke Littler 3–0 Adam Sevada
@@ -762,20 +762,20 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 2 · avondsessie · wedstrijd 3 van 4\, starttijd gescha
  t\n\nSessie:\n✅ Kevin Doets 3–1 Connor Scutt\n✅ Beau Greaves 3–2 G
  abriel Clemens\n✅ Luke Littler 3–0 Adam Sevada\n✅ Jermaine Wattimena
-  3–0 Ricky Evans\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+  3–0 Ricky Evans\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-073@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261221T123000Z
 DTEND:20261221T133000Z
-SUMMARY:🎯 William O'Connor – Ritchie Edhouse
+SUMMARY:✅ William O'Connor 2–3 Ritchie Edhouse
 LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 2 · middagsessie · eerste wedstrijd van de sessie\n\nS
- essie:\n▫️ William O'Connor – Ritchie Edhouse\n▫️ Krzysztof Rata
- jski – Christian Perez\n▫️ Adam Gawlas – Charlie Manby\n▫️ Rob
-  Cross – Ricardo Pietreczko\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ essie:\n✅ William O'Connor 2–3 Ritchie Edhouse\n✅ Krzysztof Ratajski
+  3–1 Christian Perez\n✅ Adam Gawlas 3–1 Charlie Manby\n✅ Rob Cross
+  3–0 Ricardo Pietreczko\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Darts begint
@@ -784,50 +784,50 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-074@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261221T133000Z
 DTEND:20261221T143000Z
-SUMMARY:🎯 Krzysztof Ratajski – Christian Perez
+SUMMARY:✅ Krzysztof Ratajski 3–1 Christian Perez
 LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 2 · middagsessie · wedstrijd 2 van 4\, starttijd gesch
- at\n\nSessie:\n▫️ William O'Connor – Ritchie Edhouse\n▫️ Krzyszt
- of Ratajski – Christian Perez\n▫️ Adam Gawlas – Charlie Manby\n▫
- ️ Rob Cross – Ricardo Pietreczko\n\nBron: Wikipedia · bijgewerkt 21-1
- 2 08:40
+ at\n\nSessie:\n✅ William O'Connor 2–3 Ritchie Edhouse\n✅ Krzysztof R
+ atajski 3–1 Christian Perez\n✅ Adam Gawlas 3–1 Charlie Manby\n✅ Ro
+ b Cross 3–0 Ricardo Pietreczko\n\nBron: Wikipedia · bijgewerkt 21-12 18
+ :14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-075@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261221T143000Z
 DTEND:20261221T153000Z
-SUMMARY:🎯 Adam Gawlas – Charlie Manby
+SUMMARY:✅ Adam Gawlas 3–1 Charlie Manby
 LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 2 · middagsessie · wedstrijd 3 van 4\, starttijd gesch
- at\n\nSessie:\n▫️ William O'Connor – Ritchie Edhouse\n▫️ Krzyszt
- of Ratajski – Christian Perez\n▫️ Adam Gawlas – Charlie Manby\n▫
- ️ Rob Cross – Ricardo Pietreczko\n\nBron: Wikipedia · bijgewerkt 21-1
- 2 08:40
+ at\n\nSessie:\n✅ William O'Connor 2–3 Ritchie Edhouse\n✅ Krzysztof R
+ atajski 3–1 Christian Perez\n✅ Adam Gawlas 3–1 Charlie Manby\n✅ Ro
+ b Cross 3–0 Ricardo Pietreczko\n\nBron: Wikipedia · bijgewerkt 21-12 18
+ :14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-076@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261221T153000Z
 DTEND:20261221T163000Z
-SUMMARY:🎯 Rob Cross – Ricardo Pietreczko
+SUMMARY:✅ Rob Cross 3–0 Ricardo Pietreczko
 LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 2 · middagsessie · wedstrijd 4 van 4\, starttijd gesch
- at\n\nSessie:\n▫️ William O'Connor – Ritchie Edhouse\n▫️ Krzyszt
- of Ratajski – Christian Perez\n▫️ Adam Gawlas – Charlie Manby\n▫
- ️ Rob Cross – Ricardo Pietreczko\n\nBron: Wikipedia · bijgewerkt 21-1
- 2 08:40
+ at\n\nSessie:\n✅ William O'Connor 2–3 Ritchie Edhouse\n✅ Krzysztof R
+ atajski 3–1 Christian Perez\n✅ Adam Gawlas 3–1 Charlie Manby\n✅ Ro
+ b Cross 3–0 Ricardo Pietreczko\n\nBron: Wikipedia · bijgewerkt 21-12 18
+ :14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-077@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261221T190000Z
 DTEND:20261221T200000Z
 SUMMARY:🎯 Martin Schindler – Karel Sedláček
@@ -835,7 +835,7 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 2 · avondsessie · eerste wedstrijd van de sessie\n\nSe
  ssie:\n▫️ Martin Schindler – Karel Sedláček\n▫️ Joe Hunt – A
  rchie Self\n▫️ Luke Humphries – Bradley Brooks\n▫️ Nathan Aspina
- ll – Callan Rydz\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ ll – Callan Rydz\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Darts begint
@@ -844,8 +844,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-078@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261221T200000Z
 DTEND:20261221T210000Z
 SUMMARY:🎯 Joe Hunt – Archie Self
@@ -853,12 +853,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 2 · avondsessie · wedstrijd 2 van 4\, starttijd gescha
  t\n\nSessie:\n▫️ Martin Schindler – Karel Sedláček\n▫️ Joe Hun
  t – Archie Self\n▫️ Luke Humphries – Bradley Brooks\n▫️ Nathan
-  Aspinall – Callan Rydz\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+  Aspinall – Callan Rydz\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-079@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261221T210000Z
 DTEND:20261221T220000Z
 SUMMARY:🎯 Luke Humphries – Bradley Brooks
@@ -866,12 +866,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 2 · avondsessie · wedstrijd 3 van 4\, starttijd gescha
  t\n\nSessie:\n▫️ Martin Schindler – Karel Sedláček\n▫️ Joe Hun
  t – Archie Self\n▫️ Luke Humphries – Bradley Brooks\n▫️ Nathan
-  Aspinall – Callan Rydz\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+  Aspinall – Callan Rydz\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-080@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261221T220000Z
 DTEND:20261221T230000Z
 SUMMARY:🎯 Nathan Aspinall – Callan Rydz
@@ -879,12 +879,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 2 · avondsessie · wedstrijd 4 van 4\, starttijd gescha
  t\n\nSessie:\n▫️ Martin Schindler – Karel Sedláček\n▫️ Joe Hun
  t – Archie Self\n▫️ Luke Humphries – Bradley Brooks\n▫️ Nathan
-  Aspinall – Callan Rydz\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+  Aspinall – Callan Rydz\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-081@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261222T123000Z
 DTEND:20261222T133000Z
 SUMMARY:🎯 Daryl Gurney – Mensur Suljovic
@@ -892,7 +892,7 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 2 · middagsessie · eerste wedstrijd van de sessie\n\nS
  essie:\n▫️ Daryl Gurney – Mensur Suljovic\n▫️ Niels Zonneveld 
  – Paolo Nebrida\n▫️ Danny Noppert – Justin Hood\n▫️ Stephen Bu
- nting – Lukas Wenig\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ nting – Lukas Wenig\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Darts begint
@@ -901,8 +901,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-084@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261222T153000Z
 DTEND:20261222T163000Z
 SUMMARY:🎯 Stephen Bunting – Lukas Wenig
@@ -910,12 +910,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 2 · middagsessie · wedstrijd 4 van 4\, starttijd gesch
  at\n\nSessie:\n▫️ Daryl Gurney – Mensur Suljovic\n▫️ Niels Zonne
  veld – Paolo Nebrida\n▫️ Danny Noppert – Justin Hood\n▫️ Steph
- en Bunting – Lukas Wenig\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ en Bunting – Lukas Wenig\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-086@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261222T200000Z
 DTEND:20261222T210000Z
 SUMMARY:🎯 Gary Anderson – Michael Smith
@@ -923,13 +923,13 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 2 · avondsessie · wedstrijd 2 van 4\, starttijd gescha
  t\n\nSessie:\n▫️ Dirk van Duijvenbode – Raymond van Barneveld\n▫
  ️ Gary Anderson – Michael Smith\n▫️ Gian van Veen – Henry Coates
- \n▫️ Ross Smith – Rob Owen\n\nBron: Wikipedia · bijgewerkt 21-12 08
- :40
+ \n▫️ Ross Smith – Rob Owen\n\nBron: Wikipedia · bijgewerkt 21-12 18
+ :14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-088@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261222T220000Z
 DTEND:20261222T230000Z
 SUMMARY:🎯 Ross Smith – Rob Owen
@@ -937,13 +937,13 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 2 · avondsessie · wedstrijd 4 van 4\, starttijd gescha
  t\n\nSessie:\n▫️ Dirk van Duijvenbode – Raymond van Barneveld\n▫
  ️ Gary Anderson – Michael Smith\n▫️ Gian van Veen – Henry Coates
- \n▫️ Ross Smith – Rob Owen\n\nBron: Wikipedia · bijgewerkt 21-12 08
- :40
+ \n▫️ Ross Smith – Rob Owen\n\nBron: Wikipedia · bijgewerkt 21-12 18
+ :14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-089@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261223T123000Z
 DTEND:20261223T133000Z
 SUMMARY:🎯 Niko Springer – Ryuta Arihara
@@ -951,7 +951,7 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 2 · middagsessie · eerste wedstrijd van de sessie\n\nS
  essie:\n▫️ Niko Springer – Ryuta Arihara\n▫️ Ryan Joyce – Niti
  n Kumar\n▫️ Raymond Smith – Alan Soutar\n▫️ Luke Woodhouse – M
- an Lok Leung\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ an Lok Leung\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Darts begint
@@ -960,8 +960,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-090@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261223T133000Z
 DTEND:20261223T143000Z
 SUMMARY:🎯 Ryan Joyce – Nitin Kumar
@@ -969,12 +969,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 2 · middagsessie · wedstrijd 2 van 4\, starttijd gesch
  at\n\nSessie:\n▫️ Niko Springer – Ryuta Arihara\n▫️ Ryan Joyce 
  – Nitin Kumar\n▫️ Raymond Smith – Alan Soutar\n▫️ Luke Woodhou
- se – Man Lok Leung\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ se – Man Lok Leung\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-091@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261223T143000Z
 DTEND:20261223T153000Z
 SUMMARY:🎯 Raymond Smith – Alan Soutar
@@ -982,12 +982,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 2 · middagsessie · wedstrijd 3 van 4\, starttijd gesch
  at\n\nSessie:\n▫️ Niko Springer – Ryuta Arihara\n▫️ Ryan Joyce 
  – Nitin Kumar\n▫️ Raymond Smith – Alan Soutar\n▫️ Luke Woodhou
- se – Man Lok Leung\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ se – Man Lok Leung\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-092@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261223T153000Z
 DTEND:20261223T163000Z
 SUMMARY:🎯 Luke Woodhouse – Man Lok Leung
@@ -995,12 +995,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 2 · middagsessie · wedstrijd 4 van 4\, starttijd gesch
  at\n\nSessie:\n▫️ Niko Springer – Ryuta Arihara\n▫️ Ryan Joyce 
  – Nitin Kumar\n▫️ Raymond Smith – Alan Soutar\n▫️ Luke Woodhou
- se – Man Lok Leung\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ se – Man Lok Leung\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-094@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261223T200000Z
 DTEND:20261223T210000Z
 SUMMARY:🎯 Ryan Searle – Cam Crabtree
@@ -1008,12 +1008,12 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 2 · avondsessie · wedstrijd 2 van 4\, starttijd gescha
  t\n\nSessie:\n▫️ Wessel Nijman – Max Hopp\n▫️ Ryan Searle – Ca
  m Crabtree\n▫️ Michael van Gerwen – Keane Barry\n▫️ Damon Heta 
- – Dave Chisnall\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ – Dave Chisnall\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-096@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261223T220000Z
 DTEND:20261223T230000Z
 SUMMARY:🎯 Damon Heta – Dave Chisnall
@@ -1021,19 +1021,19 @@ LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 2 · avondsessie · wedstrijd 4 van 4\, starttijd gescha
  t\n\nSessie:\n▫️ Wessel Nijman – Max Hopp\n▫️ Ryan Searle – Ca
  m Crabtree\n▫️ Michael van Gerwen – Keane Barry\n▫️ Damon Heta 
- – Dave Chisnall\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ – Dave Chisnall\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-097@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261227T123000Z
 DTEND:20261227T135000Z
 SUMMARY:🎯 Ronde 3: nog onbekend
 LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 3 · middagsessie · eerste wedstrijd van de sessie\n\nS
  essie:\n▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbekend\n\nB
- ron: Wikipedia · bijgewerkt 21-12 08:40
+ ron: Wikipedia · bijgewerkt 21-12 18:14
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Darts begint
@@ -1042,39 +1042,39 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-098@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261227T135000Z
 DTEND:20261227T151000Z
 SUMMARY:🎯 Ronde 3: nog onbekend
 LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 3 · middagsessie · wedstrijd 2 van 3\, starttijd gesch
  at\n\nSessie:\n▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbeke
- nd\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ nd\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-099@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261227T151000Z
 DTEND:20261227T163000Z
 SUMMARY:🎯 Ronde 3: nog onbekend
 LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 3 · middagsessie · wedstrijd 3 van 3\, starttijd gesch
  at\n\nSessie:\n▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbeke
- nd\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ nd\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-100@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261227T190000Z
 DTEND:20261227T202000Z
 SUMMARY:🎯 Ronde 3: nog onbekend
 LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 3 · avondsessie · eerste wedstrijd van de sessie\n\nSe
  ssie:\n▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbekend\n\nBr
- on: Wikipedia · bijgewerkt 21-12 08:40
+ on: Wikipedia · bijgewerkt 21-12 18:14
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Darts begint
@@ -1083,39 +1083,39 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-101@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261227T202000Z
 DTEND:20261227T214000Z
 SUMMARY:🎯 Ronde 3: nog onbekend
 LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 3 · avondsessie · wedstrijd 2 van 3\, starttijd gescha
  t\n\nSessie:\n▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbeken
- d\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ d\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-102@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261227T214000Z
 DTEND:20261227T230000Z
 SUMMARY:🎯 Ronde 3: nog onbekend
 LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 3 · avondsessie · wedstrijd 3 van 3\, starttijd gescha
  t\n\nSessie:\n▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbeken
- d\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ d\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-103@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261228T123000Z
 DTEND:20261228T135000Z
 SUMMARY:🎯 Ronde 3: nog onbekend
 LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 3 · middagsessie · eerste wedstrijd van de sessie\n\nS
  essie:\n▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbekend\n\nB
- ron: Wikipedia · bijgewerkt 21-12 08:40
+ ron: Wikipedia · bijgewerkt 21-12 18:14
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Darts begint
@@ -1124,39 +1124,39 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-104@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261228T135000Z
 DTEND:20261228T151000Z
 SUMMARY:🎯 Ronde 3: nog onbekend
 LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 3 · middagsessie · wedstrijd 2 van 3\, starttijd gesch
  at\n\nSessie:\n▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbeke
- nd\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ nd\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-105@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261228T151000Z
 DTEND:20261228T163000Z
 SUMMARY:🎯 Ronde 3: nog onbekend
 LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 3 · middagsessie · wedstrijd 3 van 3\, starttijd gesch
  at\n\nSessie:\n▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbeke
- nd\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ nd\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-106@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261228T190000Z
 DTEND:20261228T202000Z
 SUMMARY:🎯 Ronde 3: nog onbekend
 LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 3 · avondsessie · eerste wedstrijd van de sessie\n\nSe
  ssie:\n▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbekend\n\nBr
- on: Wikipedia · bijgewerkt 21-12 08:40
+ on: Wikipedia · bijgewerkt 21-12 18:14
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Darts begint
@@ -1165,39 +1165,39 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-107@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261228T202000Z
 DTEND:20261228T214000Z
 SUMMARY:🎯 Ronde 3: nog onbekend
 LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 3 · avondsessie · wedstrijd 2 van 3\, starttijd gescha
  t\n\nSessie:\n▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbeken
- d\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ d\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-108@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261228T214000Z
 DTEND:20261228T230000Z
 SUMMARY:🎯 Ronde 3: nog onbekend
 LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 3 · avondsessie · wedstrijd 3 van 3\, starttijd gescha
  t\n\nSessie:\n▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbeken
- d\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ d\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-109@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261229T123000Z
 DTEND:20261229T135000Z
 SUMMARY:🎯 Ronde 3: nog onbekend
 LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 3 · middagsessie · eerste wedstrijd van de sessie\n\nS
  essie:\n▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbekend\n\nB
- ron: Wikipedia · bijgewerkt 21-12 08:40
+ ron: Wikipedia · bijgewerkt 21-12 18:14
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Darts begint
@@ -1206,39 +1206,39 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-110@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261229T135000Z
 DTEND:20261229T151000Z
 SUMMARY:🎯 Ronde 3: nog onbekend
 LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 3 · middagsessie · wedstrijd 2 van 3\, starttijd gesch
  at\n\nSessie:\n▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbeke
- nd\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ nd\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-111@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261229T151000Z
 DTEND:20261229T163000Z
 SUMMARY:🎯 Ronde 3: nog onbekend
 LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 3 · middagsessie · wedstrijd 3 van 3\, starttijd gesch
  at\n\nSessie:\n▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbeke
- nd\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ nd\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-112@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261229T190000Z
 DTEND:20261229T202000Z
 SUMMARY:🎯 Ronde 3: nog onbekend
 LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 3 · avondsessie · eerste wedstrijd van de sessie\n\nSe
  ssie:\n▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbekend\n\nBr
- on: Wikipedia · bijgewerkt 21-12 08:40
+ on: Wikipedia · bijgewerkt 21-12 18:14
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Darts begint
@@ -1247,39 +1247,39 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-113@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261229T202000Z
 DTEND:20261229T214000Z
 SUMMARY:🎯 Ronde 4: nog onbekend
 LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 4 · avondsessie · wedstrijd 2 van 3\, starttijd gescha
  t\n\nSessie:\n▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbeken
- d\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ d\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-114@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261229T214000Z
 DTEND:20261229T230000Z
 SUMMARY:🎯 Ronde 4: nog onbekend
 LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 4 · avondsessie · wedstrijd 3 van 3\, starttijd gescha
  t\n\nSessie:\n▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbeken
- d\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ d\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-115@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261230T123000Z
 DTEND:20261230T135000Z
 SUMMARY:🎯 Ronde 4: nog onbekend
 LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 4 · middagsessie · eerste wedstrijd van de sessie\n\nS
  essie:\n▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbekend\n\nB
- ron: Wikipedia · bijgewerkt 21-12 08:40
+ ron: Wikipedia · bijgewerkt 21-12 18:14
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Darts begint
@@ -1288,39 +1288,39 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-116@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261230T135000Z
 DTEND:20261230T151000Z
 SUMMARY:🎯 Ronde 4: nog onbekend
 LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 4 · middagsessie · wedstrijd 2 van 3\, starttijd gesch
  at\n\nSessie:\n▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbeke
- nd\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ nd\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-117@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261230T151000Z
 DTEND:20261230T163000Z
 SUMMARY:🎯 Ronde 4: nog onbekend
 LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 4 · middagsessie · wedstrijd 3 van 3\, starttijd gesch
  at\n\nSessie:\n▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbeke
- nd\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ nd\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-118@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261230T190000Z
 DTEND:20261230T202000Z
 SUMMARY:🎯 Ronde 4: nog onbekend
 LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 4 · avondsessie · eerste wedstrijd van de sessie\n\nSe
  ssie:\n▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbekend\n\nBr
- on: Wikipedia · bijgewerkt 21-12 08:40
+ on: Wikipedia · bijgewerkt 21-12 18:14
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Darts begint
@@ -1329,39 +1329,39 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-119@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261230T202000Z
 DTEND:20261230T214000Z
 SUMMARY:🎯 Ronde 4: nog onbekend
 LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 4 · avondsessie · wedstrijd 2 van 3\, starttijd gescha
  t\n\nSessie:\n▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbeken
- d\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ d\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-120@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20261230T214000Z
 DTEND:20261230T230000Z
 SUMMARY:🎯 Ronde 4: nog onbekend
 LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Ronde 4 · avondsessie · wedstrijd 3 van 3\, starttijd gescha
  t\n\nSessie:\n▫️ nog onbekend\n▫️ nog onbekend\n▫️ nog onbeken
- d\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ d\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-121@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20270101T123000Z
 DTEND:20270101T143000Z
 SUMMARY:🎯 Kwartfinale: nog onbekend
 LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Kwartfinale · middagsessie · eerste wedstrijd van de sessie\
  n\nSessie:\n▫️ nog onbekend\n▫️ nog onbekend\n\nBron: Wikipedia ·
-  bijgewerkt 21-12 08:40
+  bijgewerkt 21-12 18:14
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Darts begint
@@ -1370,27 +1370,27 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-122@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20270101T143000Z
 DTEND:20270101T163000Z
 SUMMARY:🎯 Kwartfinale: nog onbekend
 LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Kwartfinale · middagsessie · wedstrijd 2 van 2\, starttijd g
  eschat\n\nSessie:\n▫️ nog onbekend\n▫️ nog onbekend\n\nBron: Wikip
- edia · bijgewerkt 21-12 08:40
+ edia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-123@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20270101T190000Z
 DTEND:20270101T210000Z
 SUMMARY:🎯 Kwartfinale: nog onbekend
 LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Kwartfinale · avondsessie · eerste wedstrijd van de sessie\n
  \nSessie:\n▫️ nog onbekend\n▫️ nog onbekend\n\nBron: Wikipedia · 
- bijgewerkt 21-12 08:40
+ bijgewerkt 21-12 18:14
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Darts begint
@@ -1399,27 +1399,27 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-124@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20270101T210000Z
 DTEND:20270101T230000Z
 SUMMARY:🎯 Kwartfinale: nog onbekend
 LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Kwartfinale · avondsessie · wedstrijd 2 van 2\, starttijd ge
  schat\n\nSessie:\n▫️ nog onbekend\n▫️ nog onbekend\n\nBron: Wikipe
- dia · bijgewerkt 21-12 08:40
+ dia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-125@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20270102T193000Z
 DTEND:20270102T213000Z
 SUMMARY:🎯 Halve finale: nog onbekend
 LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Halve finale · avondsessie · eerste wedstrijd van de sessie\
  n\nSessie:\n▫️ nog onbekend\n▫️ nog onbekend\n\nBron: Wikipedia ·
-  bijgewerkt 21-12 08:40
+  bijgewerkt 21-12 18:14
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Darts begint
@@ -1428,26 +1428,26 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-126@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20270102T213000Z
 DTEND:20270102T233000Z
 SUMMARY:🎯 Halve finale: nog onbekend
 LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:Halve finale · avondsessie · wedstrijd 2 van 2\, starttijd g
  eschat\n\nSessie:\n▫️ nog onbekend\n▫️ nog onbekend\n\nBron: Wikip
- edia · bijgewerkt 21-12 08:40
+ edia · bijgewerkt 21-12 18:14
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wk-2027-match-127@wk-darts
-DTSTAMP:20261221T074042Z
-LAST-MODIFIED:20261221T074042Z
+DTSTAMP:20261221T171417Z
+LAST-MODIFIED:20261221T171417Z
 DTSTART:20270103T200000Z
 DTEND:20270103T233000Z
 SUMMARY:🎯 FINALE: nog onbekend
 LOCATION:Alexandra Palace\, Londen
 DESCRIPTION:FINALE · avondsessie · eerste wedstrijd van de sessie\n\nSes
- sie:\n▫️ nog onbekend\n\nBron: Wikipedia · bijgewerkt 21-12 08:40
+ sie:\n▫️ nog onbekend\n\nBron: Wikipedia · bijgewerkt 21-12 18:14
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Darts begint
